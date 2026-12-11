@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101610"><title>登录 · 跃动 STRIDE</title><link rel="stylesheet" href="/login.css"><script src="/lucide.js" defer></script><script src="/login.js" defer></script></head>
+<body>
+  <main class="login-shell" id="stride-login">
+    <section class="training-hero" aria-label="跃动，大学生 AI 自适应训练">
+      <img class="hero-photo" src="/login-hero.png" alt="两位成年大学生在夕阳下的校园跑道上跑步，AI 生成运动主题配图" fetchpriority="high">
+      <div class="hero-shade"></div><div class="hero-grain" aria-hidden="true"></div>
+      <a class="brand" href="/" aria-label="跃动首页"><span class="brand-symbol"><i data-lucide="activity" aria-hidden="true"></i></span><span>跃动<small>STRIDE</small></span></a>
+      <div class="hero-copy"><p class="eyebrow"><span></span> YOUR PACE. YOUR PROGRESS.</p><h1>把想开始，<br>变成<span>已开始。</span></h1><p class="hero-subtitle">每一次行动，都有反馈。<br>让 AI 陪你找到适合自己的训练节奏。</p></div>
+      <div class="motion-lanes" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="hero-bottom"><div class="training-pill"><span class="pill-icon"><i data-lucide="sparkles" aria-hidden="true"></i></span><div><b>你的专属 AI 训练伙伴</b><span>训练计划 · 食堂饮食 · 运动反馈</span></div><div class="rhythm-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div><div class="hero-foot"><span>为大学生活，留一点运动的时间。</span><button type="button" class="motion-toggle" id="motion-toggle" aria-pressed="true"><i data-lucide="pause" aria-hidden="true"></i><span>暂停动效</span></button></div></div>
+    </section>
+    <section class="login-panel" aria-labelledby="login-title">
+      <div class="panel-top"><span>YOUR TRAINING SPACE</span><span class="panel-mark">S /</span></div>
+      <div class="form-wrap"><div class="login-emblem"><i data-lucide="fingerprint" aria-hidden="true"></i><span class="emblem-orbit" aria-hidden="true"></span></div><p class="form-kicker">下一次进步，从这里开始</p><h2 id="login-title">欢迎来到<span>跃动。</span></h2><p class="form-intro">用邮箱验证码登录，<br>开启属于你的训练与饮食计划。</p>
+        <form id="login-form" novalidate>
+          <label class="field-label" for="login-email">邮箱地址</label><div class="input-wrap"><i data-lucide="mail" aria-hidden="true"></i><input id="login-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="请输入你的邮箱" maxlength="254" required aria-describedby="email-help"></div><p id="email-help" class="field-help">支持 QQ、163、学校邮箱等常用邮箱</p>
+          <label class="field-label code-label" for="login-code">邮箱验证码</label><div class="code-row"><input id="login-code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="6 位验证码" maxlength="6" pattern="[0-9]{6}" required><button type="button" class="send-code" id="send-code">获取验证码</button></div>
+          <p class="message" id="login-message" role="status" aria-live="polite">验证码 5 分钟内有效，请勿分享给他人。</p>
+          <button class="login-submit" id="login-submit" type="submit"><span>验证并开启训练</span><i data-lucide="zap" aria-hidden="true"></i></button>
+          <p class="signup-note"><i data-lucide="user-check" aria-hidden="true"></i>首次验证后自动创建账号，无需设置密码</p>
+        </form>
+        <div class="form-divider"></div>
+        <div class="benefits"><span><i data-lucide="dumbbell" aria-hidden="true"></i>适合你的训练</span><span><i data-lucide="utensils" aria-hidden="true"></i>吃练一起安排</span><span><i data-lucide="chart-no-axes-combined" aria-hidden="true"></i>看得见的积累</span></div>
+        <details class="privacy-note"><summary><i data-lucide="shield-check" aria-hidden="true"></i>你的资料如何保存</summary><p>邮箱用于登录验证。个人档案、训练记录和 AI 对话按账号保存在本地服务中。与 AI 对话时，提交的资料会发送给 DeepSeek；摄像头画面不上传。</p></details>
+      </div>
+      <footer class="panel-footer"><span>STRIDE / AI ADAPTIVE TRAINING</span><span>校园体能 · 毕设演示</span></footer>
+    </section>
+  </main>
+</body></html>

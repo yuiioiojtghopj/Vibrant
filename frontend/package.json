@@ -1,0 +1,22 @@
+{
+  "name": "stride-fitness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "node --test pose.test.mjs"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "1.3.0",
+    "element-plus": "2.14.9",
+    "lucide-vue-next": "0.468.0",
+    "vue": "3.5.47"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.1.1",
+    "playwright": "1.66.0",
+    "vite": "8.4.2"
+  }
+}

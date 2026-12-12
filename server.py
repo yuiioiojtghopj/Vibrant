@@ -64,11 +64,11 @@ class Handler(BaseHTTPRequestHandler):
                 self.user();return self.send_data(410,{'error':'旧版原型接口已升级，请刷新页面。'})
             files={'/':'login.html','/index.html':'login.html','/login':'login.html','/login.css':'login.css','/login.js':'login.js','/login-hero.png':'login-hero.png','/motivation.jpg':'motivation.jpg','/lucide.js':'lucide.js'}
             if path in files:p=ROOT/'public'/files[path]
-            elif path.startswith('/ui/assets/') or path.startswith('/models/'):
-                p=(ROOT/'public'/path.lstrip('/')).resolve();parent=(ROOT/'public'/('ui/assets' if path.startswith('/ui/') else 'models')).resolve()
-                if not p.is_relative_to(parent) or p.suffix.lower() not in ['.js','.mjs','.wasm','.task','.css','.woff2','.svg']:return self.send_data(404,{'error':'文件不存在。'})
+            elif path.startswith(('/ui/assets/','/models/','/exercises/')):
+                p=(ROOT/'public'/path.lstrip('/')).resolve();parent=(ROOT/'public'/('ui/assets' if path.startswith('/ui/') else 'exercises' if path.startswith('/exercises/') else 'models')).resolve()
+                if not p.is_relative_to(parent) or p.suffix.lower() not in ['.js','.mjs','.wasm','.task','.css','.woff2','.svg','.gif','.json','.txt','.csv','.zip']:return self.send_data(404,{'error':'文件不存在。'})
             else:return self.send_data(404,{'error':'页面不存在。'})
-            types={'.js':'text/javascript','.mjs':'text/javascript','.wasm':'application/wasm','.task':'application/octet-stream','.css':'text/css','.html':'text/html'}
+            types={'.js':'text/javascript','.mjs':'text/javascript','.wasm':'application/wasm','.task':'application/octet-stream','.css':'text/css','.html':'text/html','.txt':'text/plain; charset=utf-8','.csv':'text/csv; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.gif':'image/gif','.zip':'application/zip'}
             return self.send_data(200,p.read_bytes(),types.get(p.suffix,mimetypes.guess_type(p.name)[0] or 'application/octet-stream'))
         except (AuthError,RuleError) as e:self.error(e)
         except FileNotFoundError:self.send_data(404,{'error':'资源尚未构建，请完成前端构建。'})

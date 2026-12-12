@@ -11,6 +11,8 @@
 - DeepSeek 聊天、资料收集、训练与三餐草案、计划版本历史。
 - 热身、多个主训练动作、组间休息与放松；暂停及进度恢复。
 - 摄像头本地姿态推理、骨骼叠加、语音指导及纠错、训练音乐和实际频谱。
+- 动作教学库：12 项中文教学、8 项本地 SVG/GIF 姿态示意，计划与训练中可随时查看；查看教学先暂停并保存进度。
+- 91 条自然口吻配音文案，按动作、场景导出 TXT / CSV / JSON，支持系统语音试听。
 - 全部训练段结束后统一反馈，结合完成情况、身体状态、体测与饮食记录更新下一次计划。
 - 体测手工录入及 CSV 导入、食堂打卡、训练日志、报告及 CSV 导出。
 
@@ -107,3 +109,35 @@ start.ps1          本地启动
 ```
 
 更详细的行为说明见 [README.txt](README.txt)。历史静态原型与本机测试截图不包含在本仓库中。
+
+## 动作资料、示意图与配音
+
+资料参考 [wger](https://github.com/wger-project/wger)，选用记录及逐项作者、许可在 `resources/teaching/`。固定版本的 [workout-motion](https://github.com/februarysea/FebruarySea-Design-Assets/tree/workout-motion) 动画源码已下载至 `third_party/workout-motion/`；应用运行时无需请求外部动作服务。
+
+当前 8 项匹配示意：深蹲、后撤弓步、臀桥、平板支撑、鸟狗式、死虫式、提踵，以及组合放松中的小腿伸展。平板与伸展为静态保持，GIF 只有一帧是正常表现。热身、踏步、快走和慢跑提供文字与语音教学，暂不使用不匹配的动画。动画不扩大摄像头识别范围，也不会改变 AI 可用动作白名单。
+
+动画采用 **PolyForm Noncommercial 1.0.0**，适用于许可范围内的非商业毕业设计；不能直接用于商业产品。wger 数据有逐项 CC 许可，中文教学改写按 CC BY-SA 4.0 发布。完整出处与声明见 `THIRD_PARTY_NOTICES.md`。
+
+- `resources/teaching/lessons.zh-CN.json`：教学和配音文案的唯一编辑源。
+- `voice-pack/教学文案.txt`：按动作逐条阅读和录制。
+- `voice-pack/教学文案.csv`：UTF-8 BOM，适合表格整理、批量生成语音。
+- `voice-pack/voice-manifest.json`：91 条文案的稳定 ID、场景、触发说明及建议 MP3 文件名。
+- `public/exercises/voice-script-pack.zh-CN.zip`：可直接下载的完整文案包。
+- `public/exercises/`：本地示意图、GIF、来源声明与素材索引。
+
+**尚未生成音频文件**。页面试听使用系统语音；训练已使用新的开组引导及现有摄像头规则的纠错文案。其他场景保留供后续录制、审核和接入，不能将文件复制进目录就视为已经启用。详细录音与触发建议见 `voice-pack/README.txt`。
+
+修改文案后重建包及前端：
+
+```powershell
+python tools/export_voice_pack.py
+npm.cmd run build --prefix frontend
+```
+
+重新生成全部 SVG/GIF（使用已安装的 Edge，不需要云端服务）：
+
+```powershell
+node tools/build_exercise_assets.mjs
+```
+
+新增教学交互回归：在单独终端运行 `python qa_server.py`，再执行 `node qa_teaching.cjs`。该服务器使用独立测试 MySQL 数据库和假邮件发送，不向真实邮箱发信。

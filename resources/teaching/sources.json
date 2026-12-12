@@ -1,0 +1,311 @@
+{
+  "warmup": {
+    "id": 1584,
+    "name": "March or jog in place",
+    "url": "https://wger.de/api/v2/exerciseinfo/1584/",
+    "api_url": "https://wger.de/api/v2/exerciseinfo/1584/",
+    "author": "MrAlfaRobot",
+    "license": "CC-BY-SA 4",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "translation_id": 2532,
+    "base_license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "author_history": [
+      "wger.de",
+      "MrAlfaRobot",
+      "admin"
+    ]
+  },
+  "squat": {
+    "id": 1312,
+    "name": "Bodyweight Squat HD",
+    "url": "https://wger.de/api/v2/exerciseinfo/1312/",
+    "api_url": "https://wger.de/api/v2/exerciseinfo/1312/",
+    "author": "hektkaso / admin",
+    "license": "CC-BY-SA 4",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "translation_id": 2277,
+    "base_license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "author_history": [
+      "hektkaso",
+      "wger.de",
+      "jptjptjptjpt",
+      "admin"
+    ]
+  },
+  "lunge": {
+    "id": 999,
+    "name": "Reverse lunges",
+    "url": "https://wger.de/api/v2/exerciseinfo/999/",
+    "api_url": "https://wger.de/api/v2/exerciseinfo/999/",
+    "author": "",
+    "license": "CC-BY-SA 4",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "translation_id": 1753,
+    "base_license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "author_history": [
+      "Gianluca Vespignani (imported from Feeel)",
+      "wger.de",
+      "philip",
+      "Diego Sanguinetti (imported from Feeel)",
+      "Miroslav Mazel (imported from Feeel)",
+      "gbpu (imported from Feeel)",
+      "floris van den bosch (imported from Feeel)",
+      "ToldYouThat (imported from Feeel)",
+      "poi / poipoipoipoipoipoipoipoipoi (imported from Feeel)",
+      "Vinicius Rodrigues (imported from Feeel)",
+      "mondstern (imported from Feeel)",
+      "Milo Ivir (imported from Feeel)",
+      "Marco Galli (imported from Feeel)",
+      "Oğuz Ersen (imported from Feeel)",
+      "bxezi (imported from Feeel)",
+      "albanobattistella (imported from Feeel)",
+      "Eduardo Celino (imported from Feeel)",
+      "Gabriel Tandil (imported from Feeel)",
+      "Rodolfo Candido (imported from Feeel)",
+      "Luis Alfredo Figueroa Bracamontes (imported from Feeel)",
+      "Vangelis Skarmoutsos (imported from Feeel)",
+      "Omer I.S. (imported from Feeel)",
+      "flexagoon (imported from Feeel)",
+      "Rex_sa (imported from Feeel)",
+      "J. Lavoie (imported from Feeel)",
+      "Reza Almanda (imported from Feeel)",
+      "Daan Vervacke (imported from Feeel)",
+      "Shimon (imported from Feeel)",
+      "Eric (imported from Feeel)",
+      "Heimen Stoffels (imported from Feeel)"
+    ]
+  },
+  "bridge": {
+    "id": 265,
+    "name": "Glute Bridge",
+    "url": "https://wger.de/api/v2/exerciseinfo/265/",
+    "api_url": "https://wger.de/api/v2/exerciseinfo/265/",
+    "author": "tdprice12",
+    "license": "CC-BY-SA 4",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "translation_id": 408,
+    "base_license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "author_history": [
+      "wger.de",
+      "aom44ja6w@mozmail.com",
+      "Konsumopfer",
+      "tdprice12"
+    ]
+  },
+  "plank": {
+    "id": 458,
+    "name": "Plank",
+    "url": "https://wger.de/api/v2/exerciseinfo/458/",
+    "api_url": "https://wger.de/api/v2/exerciseinfo/458/",
+    "author": "YYCfit / BFad07",
+    "license": "CC-BY-SA 3",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "translation_id": 238,
+    "base_license": {
+      "id": 1,
+      "full_name": " Creative Commons Attribution Share Alike 3",
+      "short_name": "CC-BY-SA 3",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+    },
+    "author_history": [
+      "clafal",
+      "Maxime Leroy (imported from Feeel)",
+      "Miroslav Mazel (imported from Feeel)",
+      "gbpu (imported from Feeel)",
+      "YYCfit / BFad07",
+      "ToldYouThat (imported from Feeel)",
+      "Jonathan D. (imported from Feeel)",
+      "Milo Ivir (imported from Feeel)",
+      "Oğuz Ersen (imported from Feeel)",
+      "bxezi (imported from Feeel)",
+      "Rodolfo Candido (imported from Feeel)",
+      "Vangelis Skarmoutsos (imported from Feeel)",
+      "Luis Alfredo Figueroa Bracamontes (imported from Feeel)",
+      "Александр Барышников (imported from Feeel)",
+      "Shimon (imported from Feeel)",
+      "utkb",
+      "aom44ja6w@mozmail.com",
+      "Eric (imported from Feeel)",
+      "Diego Sanguinetti (imported from Feeel)",
+      "floris van den bosch (imported from Feeel)",
+      "poi / poipoipoipoipoipoipoipoipoi (imported from Feeel)",
+      "Vinicius Rodrigues (imported from Feeel)",
+      "mondstern (imported from Feeel)",
+      "Eduardo Celino (imported from Feeel)",
+      "Gabriel Tandil (imported from Feeel)",
+      "Rex_sa (imported from Feeel)",
+      "Omer I.S. (imported from Feeel)",
+      "flexagoon (imported from Feeel)",
+      "J. Lavoie (imported from Feeel)",
+      "Reza Almanda (imported from Feeel)",
+      "Clément Mondon (imported from Feeel)",
+      "Daan Vervacke (imported from Feeel)",
+      "Sepplx",
+      "Heimen Stoffels (imported from Feeel)"
+    ]
+  },
+  "bird": {
+    "id": 1572,
+    "name": "Bird Dog",
+    "url": "https://wger.de/api/v2/exerciseinfo/1572/",
+    "api_url": "https://wger.de/api/v2/exerciseinfo/1572/",
+    "author": "Settebello",
+    "license": "CC-BY-SA 4",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "translation_id": 2520,
+    "base_license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "author_history": [
+      "wger.de",
+      "Settebello"
+    ]
+  },
+  "deadbug": {
+    "id": 178,
+    "name": "Deadbug",
+    "url": "https://wger.de/api/v2/exerciseinfo/178/",
+    "api_url": "https://wger.de/api/v2/exerciseinfo/178/",
+    "author": "Metin",
+    "license": "CC-BY-SA 4",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "translation_id": 544,
+    "base_license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "author_history": [
+      "Metin",
+      "wger.de",
+      "jptjptjptjpt",
+      "wgerjhn",
+      "aom44ja6w@mozmail.com"
+    ]
+  },
+  "calf": {
+    "id": 1243,
+    "name": "Double Leg Calf Raise",
+    "url": "https://wger.de/api/v2/exerciseinfo/1243/",
+    "api_url": "https://wger.de/api/v2/exerciseinfo/1243/",
+    "author": "erikocobra",
+    "license": "CC-BY-SA 4",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "translation_id": 2205,
+    "base_license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "author_history": [
+      "wger.de",
+      "jptjptjptjpt",
+      "erikocobra"
+    ]
+  },
+  "march": {
+    "id": 1584,
+    "name": "March or jog in place",
+    "url": "https://wger.de/api/v2/exerciseinfo/1584/",
+    "api_url": "https://wger.de/api/v2/exerciseinfo/1584/",
+    "author": "MrAlfaRobot",
+    "license": "CC-BY-SA 4",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "translation_id": 2532,
+    "base_license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "author_history": [
+      "wger.de",
+      "MrAlfaRobot",
+      "admin"
+    ]
+  },
+  "walk": {
+    "id": 1104,
+    "name": "Walking",
+    "url": "https://wger.de/api/v2/exerciseinfo/1104/",
+    "api_url": "https://wger.de/api/v2/exerciseinfo/1104/",
+    "author": "",
+    "license": "CC-BY-SA 4",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "translation_id": 2067,
+    "base_license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "author_history": []
+  },
+  "jog": {
+    "id": 319,
+    "name": "Jogging",
+    "url": "https://wger.de/api/v2/exerciseinfo/319/",
+    "api_url": "https://wger.de/api/v2/exerciseinfo/319/",
+    "author": "Papazit",
+    "license": "CC-BY-SA 4",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "translation_id": 423,
+    "base_license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "author_history": [
+      "wger.de",
+      "jptjptjptjpt",
+      "dewian000",
+      "Papazit"
+    ]
+  },
+  "cooldown": {
+    "id": 1239,
+    "name": "Standing Calf Stretch",
+    "url": "https://wger.de/api/v2/exerciseinfo/1239/",
+    "api_url": "https://wger.de/api/v2/exerciseinfo/1239/",
+    "author": "erikocobra",
+    "license": "CC-BY-SA 4",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "translation_id": 2201,
+    "base_license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "author_history": [
+      "wger.de",
+      "erikocobra"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+import { upperMobilityStudies } from './mobility-upper.js';
+import { hipMobilityStudies } from './mobility-hips.js';
+import { standingMobilityStudies } from './mobility-standing.js';
+import { locomotionMobilityStudies } from './mobility-locomotion.js';
+import { floorFlexibilityStudies } from './flexibility-floor.js';
+import { standingFlexibilityStudies } from './flexibility-standing.js';
+import { rhythmConditioningStudies } from './conditioning-rhythm.js';
+import { floorConditioningStudies } from './conditioning-floor.js';
+import { travelingConditioningStudies } from './conditioning-locomotion.js';
+import { ropeConditioningStudies } from './conditioning-ropes.js';
+import { ballConditioningStudies } from './conditioning-ball.js';
+import { compoundStrengthStudies } from './strength-compound.js';
+import { getUpStrengthStudies } from './strength-get-up.js';
+import { lowerStrengthStudies } from './strength-lower.js';
+import { supportStrengthStudies } from './strength-support.js';
+import { ballStrengthStudies } from './strength-ball.js';
+import { holdStrengthStudies } from './strength-holds.js';
+
+export const mobility250Studies = [...upperMobilityStudies, ...hipMobilityStudies, ...standingMobilityStudies, ...locomotionMobilityStudies] as const;
+export const flexibility250Studies = [...floorFlexibilityStudies, ...standingFlexibilityStudies] as const;
+export const conditioning250Studies = [...rhythmConditioningStudies, ...floorConditioningStudies, ...travelingConditioningStudies, ...ropeConditioningStudies, ...ballConditioningStudies] as const;
+export const strength250Studies = [...compoundStrengthStudies, ...getUpStrengthStudies, ...lowerStrengthStudies, ...supportStrengthStudies, ...ballStrengthStudies, ...holdStrengthStudies] as const;
+export const expansion250Studies = [...mobility250Studies, ...flexibility250Studies, ...conditioning250Studies, ...strength250Studies] as const;

@@ -1,0 +1,14 @@
+import { lowerAccessoryStudies } from './accessory-lower.js';
+import { lowerEquipmentStudies } from './accessory-lower-equipment.js';
+import { movingAccessoryStudies } from './accessory-moving.js';
+import { suspensionAccessoryStudies } from './accessory-suspension.js';
+import { armAccessoryStudies } from './accessory-arms.js';
+import { upperAccessoryStudies } from './accessory-upper.js';
+import { basicPlyometricStudies } from './plyometric-basic.js';
+import { travelPlyometricStudies } from './plyometric-travel.js';
+import { unilateralPlyometricStudies } from './plyometric-unilateral.js';
+import { reactivePlyometricStudies } from './plyometric-reactive.js';
+import { advancedPlyometricStudies } from './plyometric-advanced.js';
+export const plyometricStudies=[...basicPlyometricStudies,...travelPlyometricStudies,...unilateralPlyometricStudies,...reactivePlyometricStudies,...advancedPlyometricStudies] as const;
+export const accessory200Studies=[...upperAccessoryStudies,...armAccessoryStudies,...lowerAccessoryStudies,...lowerEquipmentStudies,...movingAccessoryStudies,...suspensionAccessoryStudies] as const;
+export const expansion200Studies=[...plyometricStudies,...accessory200Studies] as const;

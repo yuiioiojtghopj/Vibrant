@@ -1,0 +1,46 @@
+{
+  "name": "@februarysea/workout-motion",
+  "version": "0.3.0",
+  "description": "500 SVG exercise illustrations with a framework-independent player and static frame renderer.",
+  "type": "module",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/februarysea/FebruarySea-Design-Assets.git"
+  },
+  "homepage": "https://jichunhou.me/FebruarySea-Design-Assets/",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./h2": {
+      "types": "./dist/h2.d.ts",
+      "import": "./dist/h2.js"
+    },
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "LICENSE",
+    "NOTICE",
+    "COMMERCIAL-LICENSE.md",
+    "README.zh-CN.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc && node scripts/export.mjs",
+    "check": "tsc --noEmit",
+    "prepare": "pnpm build",
+    "prepack": "pnpm build"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  },
+  "packageManager": "pnpm@10.28.2"
+}

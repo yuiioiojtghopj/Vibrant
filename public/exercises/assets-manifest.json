@@ -1,0 +1,74 @@
+[
+  {
+    "exercise_id": "squat",
+    "motion_id": "bodyweight-squat",
+    "frames": 48,
+    "isometric": false,
+    "duration_ms": 3800,
+    "source_commit": "d9df00ea1eb6f87633001673272222ee6a5e0736",
+    "license": "PolyForm-Noncommercial-1.0.0"
+  },
+  {
+    "exercise_id": "lunge",
+    "motion_id": "reverse-lunge",
+    "frames": 48,
+    "isometric": false,
+    "duration_ms": 4100,
+    "source_commit": "d9df00ea1eb6f87633001673272222ee6a5e0736",
+    "license": "PolyForm-Noncommercial-1.0.0"
+  },
+  {
+    "exercise_id": "bridge",
+    "motion_id": "glute-bridge",
+    "frames": 48,
+    "isometric": false,
+    "duration_ms": 3400,
+    "source_commit": "d9df00ea1eb6f87633001673272222ee6a5e0736",
+    "license": "PolyForm-Noncommercial-1.0.0"
+  },
+  {
+    "exercise_id": "plank",
+    "motion_id": "forearm-plank",
+    "frames": 1,
+    "isometric": true,
+    "duration_ms": 4200,
+    "source_commit": "d9df00ea1eb6f87633001673272222ee6a5e0736",
+    "license": "PolyForm-Noncommercial-1.0.0"
+  },
+  {
+    "exercise_id": "bird",
+    "motion_id": "bird-dog",
+    "frames": 48,
+    "isometric": false,
+    "duration_ms": 6400,
+    "source_commit": "d9df00ea1eb6f87633001673272222ee6a5e0736",
+    "license": "PolyForm-Noncommercial-1.0.0"
+  },
+  {
+    "exercise_id": "deadbug",
+    "motion_id": "dead-bug",
+    "frames": 48,
+    "isometric": false,
+    "duration_ms": 6200,
+    "source_commit": "d9df00ea1eb6f87633001673272222ee6a5e0736",
+    "license": "PolyForm-Noncommercial-1.0.0"
+  },
+  {
+    "exercise_id": "calf",
+    "motion_id": "standing-calf-raise",
+    "frames": 48,
+    "isometric": false,
+    "duration_ms": 3400,
+    "source_commit": "d9df00ea1eb6f87633001673272222ee6a5e0736",
+    "license": "PolyForm-Noncommercial-1.0.0"
+  },
+  {
+    "exercise_id": "cooldown",
+    "motion_id": "wall-calf-stretch",
+    "frames": 1,
+    "isometric": true,
+    "duration_ms": 4200,
+    "source_commit": "d9df00ea1eb6f87633001673272222ee6a5e0736",
+    "license": "PolyForm-Noncommercial-1.0.0"
+  }
+]

@@ -1,0 +1,2867 @@
+[
+  {
+    "id": 1584,
+    "uuid": "564dc73e-e8d4-4fd1-85ab-64dce4dd3ea0",
+    "created": "2025-07-31T00:38:50.267102+02:00",
+    "last_update": "2026-10-31T00:07:20.879433+01:00",
+    "last_update_global": "2026-10-31T00:07:20.879433+01:00",
+    "category": {
+      "id": 15,
+      "name": "Cardio"
+    },
+    "muscles": [
+      {
+        "id": 11,
+        "name": "Biceps femoris",
+        "name_en": "Hamstrings",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-11.54ef31755917.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-11.a2bc76fe157a.svg"
+      },
+      {
+        "id": 7,
+        "name": "Gastrocnemius",
+        "name_en": "Calves",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-7.edbd8c381b0c.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-7.2f836b0cd383.svg"
+      },
+      {
+        "id": 8,
+        "name": "Gluteus maximus",
+        "name_en": "Glutes",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-8.fbdfb46f3bc0.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-8.605e4e1a0277.svg"
+      },
+      {
+        "id": 10,
+        "name": "Quadriceps femoris",
+        "name_en": "Quads",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-10.b1445ea1acf6.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-10.55e36d852778.svg"
+      }
+    ],
+    "muscles_secondary": [
+      {
+        "id": 2,
+        "name": "Anterior deltoid",
+        "name_en": "Shoulders",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-2.e1e1205a3202.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-2.74ea636ad97b.svg"
+      },
+      {
+        "id": 1,
+        "name": "Biceps brachii",
+        "name_en": "Biceps",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-1.8790f8a0b3b9.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-1.e08c58a194b9.svg"
+      },
+      {
+        "id": 14,
+        "name": "Obliquus externus abdominis",
+        "name_en": "",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-14.153978038d0b.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-14.afd582849ae9.svg"
+      },
+      {
+        "id": 6,
+        "name": "Rectus abdominis",
+        "name_en": "Abs",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-6.592f938fa8c7.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-6.370f77c2860e.svg"
+      },
+      {
+        "id": 5,
+        "name": "Triceps brachii",
+        "name_en": "Triceps",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-5.8a2b934b5486.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-5.68eb84d675a5.svg"
+      }
+    ],
+    "equipment": [
+      {
+        "id": 7,
+        "name": "none (bodyweight exercise)"
+      }
+    ],
+    "license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_author": "MrAlfaRobot",
+    "images": [],
+    "translations": [
+      {
+        "id": 4100,
+        "uuid": "0786b61f-bc42-45c9-8efc-e7a4d54c7fc3",
+        "name": "Auf der Stelle marschieren oder joggen",
+        "exercise": 1584,
+        "description": "<p>Gelenkschonende Herz-Kreislauf-Übung, die das Laufen ohne Fortbewegung simuliert. Ideal zum Aufwärmen, zur Verbesserung der Ausdauer oder zum Training auf kleinem Raum.</p>\n",
+        "description_source": "Gelenkschonende Herz-Kreislauf-Übung, die das Laufen ohne Fortbewegung simuliert. Ideal zum Aufwärmen, zur Verbesserung der Ausdauer oder zum Training auf kleinem Raum.",
+        "created": "2026-06-19T17:56:47.004825+02:00",
+        "language": 1,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      },
+      {
+        "id": 2532,
+        "uuid": "d7a6a419-0c7e-4580-9d8d-f285d748a372",
+        "name": "March or jog in place",
+        "exercise": 1584,
+        "description": "<p>Low-impact cardiovascular exercise that simulates running without moving, ideal for warming up, improving endurance, or training in small spaces.</p>\n",
+        "description_source": "Low-impact cardiovascular exercise that simulates running without moving, ideal for warming up, improving endurance, or training in small spaces.",
+        "created": "2025-07-31T00:38:50.625368+02:00",
+        "language": 2,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "MrAlfaRobot",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "MrAlfaRobot"
+        ]
+      },
+      {
+        "id": 2627,
+        "uuid": "60be035b-4b59-42fe-8afa-ca70250d23c9",
+        "name": "Marcha o trote en el lugar",
+        "exercise": 1584,
+        "description": "<p>Ejercicio cardiovascular de bajo impacto que simula correr sin desplazamiento, ideal para calentar, mejorar la resistencia o entrenar en espacios reducidos.</p>\n",
+        "description_source": "Ejercicio cardiovascular de bajo impacto que simula correr sin desplazamiento, ideal para calentar, mejorar la resistencia o entrenar en espacios reducidos.",
+        "created": "2025-09-09T18:02:45.539629+02:00",
+        "language": 4,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "admin",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "admin"
+        ]
+      },
+      {
+        "id": 4709,
+        "uuid": "626cee89-aa14-471e-9cc8-74ae07a3dcf7",
+        "name": "Marche ou course sur place",
+        "exercise": 1584,
+        "description": "<p>Exercice cardiovasculaire à faible impact qui simule la course sans se déplacer, idéal pour s'échauffer, améliorer l'endurance ou s'entraîner dans des espaces réduits.</p>\n",
+        "description_source": "Exercice cardiovasculaire à faible impact qui simule la course sans se déplacer, idéal pour s'échauffer, améliorer l'endurance ou s'entraîner dans des espaces réduits.",
+        "created": "2026-06-19T18:45:21.632742+02:00",
+        "language": 12,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      }
+    ],
+    "variation_group": "410fbd5a-e57c-4c39-b3b5-d49470ec141a",
+    "videos": [],
+    "author_history": [
+      "MrAlfaRobot"
+    ],
+    "total_authors_history": [
+      "wger.de",
+      "MrAlfaRobot",
+      "admin"
+    ]
+  },
+  {
+    "id": 1312,
+    "uuid": "edc3f6b7-96b0-4967-90d7-bba9d7d442cb",
+    "created": "2024-06-30T09:59:03.798621+02:00",
+    "last_update": "2026-10-31T00:07:47.269800+01:00",
+    "last_update_global": "2026-10-31T00:07:47.269800+01:00",
+    "category": {
+      "id": 9,
+      "name": "Legs"
+    },
+    "muscles": [
+      {
+        "id": 10,
+        "name": "Quadriceps femoris",
+        "name_en": "Quads",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-10.b1445ea1acf6.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-10.55e36d852778.svg"
+      }
+    ],
+    "muscles_secondary": [
+      {
+        "id": 7,
+        "name": "Gastrocnemius",
+        "name_en": "Calves",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-7.edbd8c381b0c.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-7.2f836b0cd383.svg"
+      },
+      {
+        "id": 8,
+        "name": "Gluteus maximus",
+        "name_en": "Glutes",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-8.fbdfb46f3bc0.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-8.605e4e1a0277.svg"
+      },
+      {
+        "id": 14,
+        "name": "Obliquus externus abdominis",
+        "name_en": "",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-14.153978038d0b.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-14.afd582849ae9.svg"
+      },
+      {
+        "id": 6,
+        "name": "Rectus abdominis",
+        "name_en": "Abs",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-6.592f938fa8c7.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-6.370f77c2860e.svg"
+      },
+      {
+        "id": 15,
+        "name": "Soleus",
+        "name_en": "",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-15.ae8e305fc9e4.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-15.9bdd8751b3e7.svg"
+      }
+    ],
+    "equipment": [
+      {
+        "id": 7,
+        "name": "none (bodyweight exercise)"
+      }
+    ],
+    "license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_author": "admin",
+    "images": [],
+    "translations": [
+      {
+        "id": 5417,
+        "uuid": "60bb4464-3ad8-4f76-84e3-68637891d086",
+        "name": "Agachamento com peso corporal",
+        "exercise": 1312,
+        "description": "<p>O agachamento é um tipo de exercício com peso corporal. É um dos exercícios mais populares para ganho de força e massa muscular. O agachamento é especialmente eficaz para focar nos músculos das pernas e do quadril.</p>\n<p>É um exercício fácil para iniciantes. Pode ajudar a fortalecer a musculatura das pernas, firmar os músculos do quadril e queimar calorias para perder peso.</p>\n<p>Ele firma os glúteos e as pernas. O agachamento é muito eficaz para firmar e fortalecer as pernas, atuando nos glúteos, nos flexores do quadril, no quadríceps, nos posteriores da coxa e nos músculos da parte interna da coxa. Além disso, o agachamento com peso corporal ajuda a modelar os glúteos.</p>\n",
+        "description_source": "O agachamento é um tipo de exercício com peso corporal. É um dos exercícios mais populares para ganho de força e massa muscular. O agachamento é especialmente eficaz para focar nos músculos das pernas e do quadril.\n\nÉ um exercício fácil para iniciantes. Pode ajudar a fortalecer a musculatura das pernas, firmar os músculos do quadril e queimar calorias para perder peso.\n\nEle firma os glúteos e as pernas. O agachamento é muito eficaz para firmar e fortalecer as pernas, atuando nos glúteos, nos flexores do quadril, no quadríceps, nos posteriores da coxa e nos músculos da parte interna da coxa. Além disso, o agachamento com peso corporal ajuda a modelar os glúteos.",
+        "created": "2026-10-24T15:58:32.882500+02:00",
+        "language": 7,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "jptjptjptjpt",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "jptjptjptjpt"
+        ]
+      },
+      {
+        "id": 2277,
+        "uuid": "f0111b47-e07f-4395-ad7d-1783f0b792d3",
+        "name": "Bodyweight Squat HD",
+        "exercise": 1312,
+        "description": "<p>Squat is a type of bodyweight exercise. It is one of the most popular exercises for strength and muscle growth. Squat is particularly effective for focusing on the muscles of the leg and hips.\nSquat are an easy exercise for beginners to do. It can help strengthen leg muscles, tighten hip muscles and burn calories to lose weight.\nIt tightens the butt and legs. Squats are very effective for firming and strengthening your legs by acting on the gluteus,hip flexors, quadriceps, hamstrings and inner thigh muscles. Also, bodyweight squats can help shape your glutes and butt.</p>\n",
+        "description_source": "Squat is a type of bodyweight exercise. It is one of the most popular exercises for strength and muscle growth. Squat is particularly effective for focusing on the muscles of the leg and hips.\nSquat are an easy exercise for beginners to do. It can help strengthen leg muscles, tighten hip muscles and burn calories to lose weight.\nIt tightens the butt and legs. Squats are very effective for firming and strengthening your legs by acting on the gluteus,hip flexors, quadriceps, hamstrings and inner thigh muscles. Also, bodyweight squats can help shape your glutes and butt.",
+        "created": "2024-06-30T09:59:05.018079+02:00",
+        "language": 2,
+        "aliases": [],
+        "notes": [
+          {
+            "id": 452,
+            "uuid": "fd2d52bb-38e7-45bd-9427-5d407d5b89b2",
+            "translation": 2277,
+            "comment": "2.- Flexiona lentamente las rodillas y deja caer las caderas para bajar el cuerpo. Mantén los talones apoyados en el suelo."
+          },
+          {
+            "id": 454,
+            "uuid": "c8bda059-ef9e-41dd-abf2-f70714b54eaf",
+            "translation": 2277,
+            "comment": "4.- Repite el número de repeticiones deseado"
+          },
+          {
+            "id": 453,
+            "uuid": "7bad0b8a-5e3a-4aed-a70d-a2abc67b769b",
+            "translation": 2277,
+            "comment": "3.- Al final del ejercicio, haz una pausa y sube con fuerza hasta la posición inicial, imitando la bajada."
+          }
+        ],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "hektkaso",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "hektkaso"
+        ]
+      },
+      {
+        "id": 2278,
+        "uuid": "386f8e8c-58d6-4ec5-93c9-e504049f45a6",
+        "name": "Bodyweight Squat HD",
+        "exercise": 1312,
+        "description": "<p>La sentadilla es un tipo de ejercicio de peso corporal. Es uno de los ejercicios más populares para la fuerza y el crecimiento muscular. La sentadilla es particularmente efectiva para enfocarse en los músculos de la pierna y las caderas.\nLas sentadillas son un ejercicio fácil de hacer para los principiantes. Puede ayudar a fortalecer los músculos de las piernas, tensar los músculos de la cadera y quemar calorías para perder peso.\nAprieta los glúteos y las piernas. Las sentadillas son muy efectivas para reafirmar y fortalecer las piernas al actuar sobre los glúteos, los flexores de la cadera, los cuádriceps, los isquiotibiales y los músculos internos del muslo. Además, las sentadillas con peso corporal pueden ayudar a dar forma a los glúteos.</p>\n",
+        "description_source": "La sentadilla es un tipo de ejercicio de peso corporal. Es uno de los ejercicios más populares para la fuerza y el crecimiento muscular. La sentadilla es particularmente efectiva para enfocarse en los músculos de la pierna y las caderas.\nLas sentadillas son un ejercicio fácil de hacer para los principiantes. Puede ayudar a fortalecer los músculos de las piernas, tensar los músculos de la cadera y quemar calorías para perder peso.\nAprieta los glúteos y las piernas. Las sentadillas son muy efectivas para reafirmar y fortalecer las piernas al actuar sobre los glúteos, los flexores de la cadera, los cuádriceps, los isquiotibiales y los músculos internos del muslo. Además, las sentadillas con peso corporal pueden ayudar a dar forma a los glúteos.",
+        "created": "2024-06-30T09:59:08.038976+02:00",
+        "language": 4,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "hektkaso",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "hektkaso"
+        ]
+      },
+      {
+        "id": 3890,
+        "uuid": "0fcc1781-ce7b-45cd-aba7-93b98f0d0fd9",
+        "name": "Kniebeuge mit Körpergewicht",
+        "exercise": 1312,
+        "description": "<p>Die Kniebeuge ist eine Art Körpergewichtsübung. Sie ist eine der beliebtesten Übungen für Kraft und Muskelwachstum. Die Kniebeuge ist besonders wirksam, um gezielt die Muskeln von Bein und Hüfte zu beanspruchen.\nKniebeugen sind eine einfache Übung für Anfänger. Sie können dabei helfen, die Beinmuskulatur zu kräftigen, die Hüftmuskulatur zu straffen und Kalorien zu verbrennen, um Gewicht zu verlieren.\nSie straffen Gesäß und Beine. Kniebeugen sind sehr wirksam, um deine Beine zu festigen und zu kräftigen, indem sie auf die Gesäßmuskulatur, die Hüftbeuger, die vordere Oberschenkelmuskulatur, die hintere Oberschenkelmuskulatur und die Muskeln der Oberschenkelinnenseite wirken. Außerdem können Kniebeugen mit Körpergewicht dabei helfen, deine Gesäßmuskulatur und dein Gesäß zu formen.</p>\n",
+        "description_source": "Die Kniebeuge ist eine Art Körpergewichtsübung. Sie ist eine der beliebtesten Übungen für Kraft und Muskelwachstum. Die Kniebeuge ist besonders wirksam, um gezielt die Muskeln von Bein und Hüfte zu beanspruchen.\nKniebeugen sind eine einfache Übung für Anfänger. Sie können dabei helfen, die Beinmuskulatur zu kräftigen, die Hüftmuskulatur zu straffen und Kalorien zu verbrennen, um Gewicht zu verlieren.\nSie straffen Gesäß und Beine. Kniebeugen sind sehr wirksam, um deine Beine zu festigen und zu kräftigen, indem sie auf die Gesäßmuskulatur, die Hüftbeuger, die vordere Oberschenkelmuskulatur, die hintere Oberschenkelmuskulatur und die Muskeln der Oberschenkelinnenseite wirken. Außerdem können Kniebeugen mit Körpergewicht dabei helfen, deine Gesäßmuskulatur und dein Gesäß zu formen.",
+        "created": "2026-06-19T17:54:52.690671+02:00",
+        "language": 1,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      },
+      {
+        "id": 4595,
+        "uuid": "227facb7-4a19-4b60-b273-a1e8bad8c100",
+        "name": "Squat au poids du corps HD",
+        "exercise": 1312,
+        "description": "<p>Le squat est un type d'exercice au poids du corps. C'est l'un des exercices les plus populaires pour la force et la prise de muscle. Le squat est particulièrement efficace pour cibler les muscles des jambes et des hanches.\nLe squat est un exercice facile à réaliser pour les débutants. Il peut aider à renforcer les muscles des jambes, à raffermir les muscles des hanches et à brûler des calories pour perdre du poids.\nIl raffermit les fessiers et les jambes. Les squats sont très efficaces pour tonifier et renforcer vos jambes en agissant sur les fessiers, les fléchisseurs de hanche, les quadriceps, les ischio-jambiers et les muscles de l'intérieur de la cuisse. De plus, les squats au poids du corps peuvent aider à galber vos fessiers.</p>\n",
+        "description_source": "Le squat est un type d'exercice au poids du corps. C'est l'un des exercices les plus populaires pour la force et la prise de muscle. Le squat est particulièrement efficace pour cibler les muscles des jambes et des hanches.\nLe squat est un exercice facile à réaliser pour les débutants. Il peut aider à renforcer les muscles des jambes, à raffermir les muscles des hanches et à brûler des calories pour perdre du poids.\nIl raffermit les fessiers et les jambes. Les squats sont très efficaces pour tonifier et renforcer vos jambes en agissant sur les fessiers, les fléchisseurs de hanche, les quadriceps, les ischio-jambiers et les muscles de l'intérieur de la cuisse. De plus, les squats au poids du corps peuvent aider à galber vos fessiers.",
+        "created": "2026-06-19T18:44:22.618029+02:00",
+        "language": 12,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      }
+    ],
+    "variation_group": "0d3f8194-301d-4768-8020-f7ec14d75635",
+    "videos": [],
+    "author_history": [
+      "hektkaso",
+      "admin"
+    ],
+    "total_authors_history": [
+      "hektkaso",
+      "wger.de",
+      "jptjptjptjpt",
+      "admin"
+    ]
+  },
+  {
+    "id": 999,
+    "uuid": "616f9026-1a1d-4ed8-b068-cfbb81b6a000",
+    "created": "2023-08-06T10:17:17.422900+02:00",
+    "last_update": "2026-07-23T12:25:05.323972+02:00",
+    "last_update_global": "2026-07-23T12:25:05.323972+02:00",
+    "category": {
+      "id": 9,
+      "name": "Legs"
+    },
+    "muscles": [
+      {
+        "id": 8,
+        "name": "Gluteus maximus",
+        "name_en": "Glutes",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-8.fbdfb46f3bc0.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-8.605e4e1a0277.svg"
+      },
+      {
+        "id": 10,
+        "name": "Quadriceps femoris",
+        "name_en": "Quads",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-10.b1445ea1acf6.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-10.55e36d852778.svg"
+      }
+    ],
+    "muscles_secondary": [
+      {
+        "id": 11,
+        "name": "Biceps femoris",
+        "name_en": "Hamstrings",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-11.54ef31755917.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-11.a2bc76fe157a.svg"
+      }
+    ],
+    "equipment": [
+      {
+        "id": 7,
+        "name": "none (bodyweight exercise)"
+      }
+    ],
+    "license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_author": "",
+    "images": [
+      {
+        "id": 335,
+        "uuid": "d0931eb3-8db0-4049-bb08-aa4036072056",
+        "exercise": 999,
+        "exercise_uuid": "616f9026-1a1d-4ed8-b068-cfbb81b6a000",
+        "image": "https://wger.de/media/exercise-images/999/d0931eb3-8db0-4049-bb08-aa4036072056.jfif",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/999/d0931eb3-8db0-4049-bb08-aa4036072056.jfif.200x200_q85.jpg",
+          "medium": "https://wger.de/media/exercise-images/999/d0931eb3-8db0-4049-bb08-aa4036072056.jfif.400x400_q85.jpg"
+        },
+        "is_main": true,
+        "style": "4",
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "philip",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "philip"
+        ],
+        "is_ai_generated": false
+      },
+      {
+        "id": 336,
+        "uuid": "8548b2d2-004d-48b4-95fd-b1b25f4e53d0",
+        "exercise": 999,
+        "exercise_uuid": "616f9026-1a1d-4ed8-b068-cfbb81b6a000",
+        "image": "https://wger.de/media/exercise-images/999/8548b2d2-004d-48b4-95fd-b1b25f4e53d0.jfif",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/999/8548b2d2-004d-48b4-95fd-b1b25f4e53d0.jfif.200x200_q85.jpg",
+          "medium": "https://wger.de/media/exercise-images/999/8548b2d2-004d-48b4-95fd-b1b25f4e53d0.jfif.400x400_q85.jpg"
+        },
+        "is_main": false,
+        "style": "4",
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "philip",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "philip"
+        ],
+        "is_ai_generated": false
+      }
+    ],
+    "translations": [
+      {
+        "id": 1756,
+        "uuid": "d1aef377-ddf7-4d34-bc34-a27f9fb13e3b",
+        "name": "Affondi inversi",
+        "exercise": 999,
+        "description": "<p>Posizione di partenza:</p>\n<p>Stare dritti, piedi alla larghezza delle anche.</p>\n<p>Passi:</p>\n<ol>\n<li>Fare un passo indietro con una gamba in modo che possa piegarsi comodamente a un angolo di 90 gradi.</li>\n<li>Piegare lentamente entrambe le ginocchia per formare un angolo di 90 gradi.</li>\n<li>Tornare alla posizione di partenza.</li>\n<li>Ripetere, alternando le gambe.</li>\n</ol>\n",
+        "description_source": "Posizione di partenza:\n\nStare dritti, piedi alla larghezza delle anche.\n\nPassi:\n\n1. Fare un passo indietro con una gamba in modo che possa piegarsi comodamente a un angolo di 90 gradi.\n2. Piegare lentamente entrambe le ginocchia per formare un angolo di 90 gradi.\n3. Tornare alla posizione di partenza.\n4. Ripetere, alternando le gambe.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 13,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Gianluca Vespignani (imported from Feeel)",
+          "albanobattistella (imported from Feeel)",
+          "J. Lavoie (imported from Feeel)",
+          "mondstern (imported from Feeel)",
+          "Marco Galli (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1754,
+        "uuid": "4edfa74a-6fbc-4b8d-81b7-db3f8a93a828",
+        "name": "Arremetidas inversas",
+        "exercise": 999,
+        "description": "<p>Posición inicial:</p>\n<p>De pie, con los pies separados a la altura de las caderas.</p>\n<p>Pasos:</p>\n<ol>\n<li>Da un paso hacia atrás con una pierna para que pueda doblarse cómodamente hasta un ángulo de 90 grados.</li>\n<li>Doble lentamente ambas rodillas hasta formar un ángulo de 90 grados.</li>\n<li>Vuelva a la posición inicial.</li>\n<li>Repita, alternando las piernas.</li>\n</ol>\n",
+        "description_source": "Posición inicial:\n\nDe pie, con los pies separados a la altura de las caderas.\n\nPasos:\n\n1. Da un paso hacia atrás con una pierna para que pueda doblarse cómodamente hasta un ángulo de 90 grados.\n2. Doble lentamente ambas rodillas hasta formar un ángulo de 90 grados.\n3. Vuelva a la posición inicial.\n4. Repita, alternando las piernas.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 4,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "mondstern (imported from Feeel)",
+          "Gabriel Tandil (imported from Feeel)",
+          "Diego Sanguinetti (imported from Feeel)",
+          "Luis Alfredo Figueroa Bracamontes (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 4423,
+        "uuid": "61d1eea9-3147-49dc-bc76-d03b0dc40b75",
+        "name": "Fentes arrière",
+        "exercise": 999,
+        "description": "<p>Position de départ :</p>\n<p>Tenez-vous droit, les pieds écartés à la largeur des hanches.</p>\n<p>Étapes :</p>\n<ol>\n<li>Faites un pas en arrière avec une jambe afin qu'elle puisse se fléchir confortablement à un angle de 90 degrés.</li>\n<li>Fléchissez lentement les deux genoux pour former des angles de 90 degrés.</li>\n<li>Revenez à la position de départ.</li>\n<li>Répétez en alternant les jambes.</li>\n</ol>\n",
+        "description_source": "Position de départ :\n\nTenez-vous droit, les pieds écartés à la largeur des hanches.\n\nÉtapes :\n\n1. Faites un pas en arrière avec une jambe afin qu'elle puisse se fléchir confortablement à un angle de 90 degrés.\n2. Fléchissez lentement les deux genoux pour former des angles de 90 degrés.\n3. Revenez à la position de départ.\n4. Répétez en alternant les jambes.",
+        "created": "2026-06-19T18:42:54.634601+02:00",
+        "language": 12,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      },
+      {
+        "id": 1755,
+        "uuid": "f6fe9aec-121d-459f-a504-69bb473f709c",
+        "name": "Iskoraci unatrag",
+        "exercise": 999,
+        "description": "",
+        "description_source": "",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 22,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Milo Ivir (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1758,
+        "uuid": "52fe0ac3-426a-48e0-ace7-7e25ef438960",
+        "name": "Lunge reverso",
+        "exercise": 999,
+        "description": "<p>Posição inicial:</p>\n<p>Fique de pé reto, com os pés afastados.</p>\n<p>Passos:</p>\n<ol>\n<li>Dê um passo para trás com uma perna para que você possa dobrar-se confortavelmente a um ângulo de 90 graus.</li>\n<li>Dobre lentamente ambos os joelhos para formar ângulos de 90 graus.</li>\n<li>Retorne para a posição inicial.</li>\n<li>Repita, alternando as pernas.</li>\n</ol>\n",
+        "description_source": "Posição inicial:\n\nFique de pé reto, com os pés afastados.\n\nPassos:\n\n1. Dê um passo para trás com uma perna para que você possa dobrar-se confortavelmente a um ângulo de 90 graus.\n2. Dobre lentamente ambos os joelhos para formar ângulos de 90 graus.\n3. Retorne para a posição inicial.\n4. Repita, alternando as pernas.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 7,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Eduardo Celino (imported from Feeel)",
+          "Rodolfo Candido (imported from Feeel)",
+          "flexagoon (imported from Feeel)",
+          "gbpu (imported from Feeel)",
+          "Vinicius Rodrigues (imported from Feeel)",
+          "mondstern (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1750,
+        "uuid": "ea40916d-710e-48da-b089-d9e6af519af4",
+        "name": "Menekuk lutut terbalik",
+        "exercise": 999,
+        "description": "<p>Posisi awal:</p>\n<p>Berdiri tegak, kaki selebar pinggul.</p>\n<p>Langkah:</p>\n<ol>\n<li>Langkah mundur dengan satu kaki sehingga dapat menekuk dengan nyaman ke sudut 90 derajat.</li>\n<li>Perlahan tekuk kedua lutut untuk membentuk sudut 90 derajat.</li>\n<li>Kembali ke posisi awal.</li>\n<li>Ulangi, kaki bergantian.</li>\n</ol>\n",
+        "description_source": "Posisi awal:\n\nBerdiri tegak, kaki selebar pinggul.\n\nLangkah:\n\n1. Langkah mundur dengan satu kaki sehingga dapat menekuk dengan nyaman ke sudut 90 derajat.\n2. Perlahan tekuk kedua lutut untuk membentuk sudut 90 derajat.\n3. Kembali ke posisi awal.\n4. Ulangi, kaki bergantian.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 23,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "mondstern (imported from Feeel)",
+          "Reza Almanda (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1757,
+        "uuid": "d0259bff-1acd-4aab-81ff-6e14408b7ed4",
+        "name": "Omgekeerde lunges",
+        "exercise": 999,
+        "description": "<p>Beginpositie:</p>\n<p>Sta recht, voeten op heupbreedte uit elkaar.</p>\n<p>Stappen:</p>\n<ol>\n<li>Stap naar achteren met één been, zodat het comfortabel kan buigen tot een hoek van 90 graden.</li>\n<li>Buig langzaam beide knieën tot een hoek van 90 graden.</li>\n<li>Keer terug naar de uitgangspositie.</li>\n<li>Herhaal, afwisselend met de benen.</li>\n</ol>\n",
+        "description_source": "Beginpositie:\n\nSta recht, voeten op heupbreedte uit elkaar.\n\nStappen:\n\n1. Stap naar achteren met één been, zodat het comfortabel kan buigen tot een hoek van 90 graden.\n2. Buig langzaam beide knieën tot een hoek van 90 graden.\n3. Keer terug naar de uitgangspositie.\n4. Herhaal, afwisselend met de benen.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 6,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "J. Lavoie (imported from Feeel)",
+          "floris van den bosch (imported from Feeel)",
+          "Daan Vervacke (imported from Feeel)",
+          "mondstern (imported from Feeel)",
+          "Heimen Stoffels (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1753,
+        "uuid": "4c461c93-c204-4171-bb4b-187ae7f6fcad",
+        "name": "Reverse lunges",
+        "exercise": 999,
+        "description": "<p>Starting position:</p>\n<p>Stand straight, feet hip-width apart.</p>\n<p>Steps:</p>\n<ol>\n<li>Step backward with one leg so it can bend comfortably to a 90 degree angle.</li>\n<li>Slowly bend both knees to form 90 degree angles.</li>\n<li>Return to the starting position.</li>\n<li>Repeat, alternating legs.</li>\n</ol>\n",
+        "description_source": "Starting position:\n\nStand straight, feet hip-width apart.\n\nSteps:\n\n1. Step backward with one leg so it can bend comfortably to a 90 degree angle.\n2. Slowly bend both knees to form 90 degree angles.\n3. Return to the starting position.\n4. Repeat, alternating legs.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 2,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Miroslav Mazel (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1759,
+        "uuid": "8d7a57c3-a7c3-4466-9e17-d48eab60bd4d",
+        "name": "Ters lunge hareketi",
+        "exercise": 999,
+        "description": "<p>Başlangıç durumu:</p>\n<p>Ayaklar kalça genişliğinde açık olacak şekilde düz durun.</p>\n<p>Adımlar:</p>\n<ol>\n<li>90 derecelik bir açıyla rahatça bükülebilmesi için tek ayakla geriye doğru adım atın.</li>\n<li>90 derecelik açılar oluşturmak için her iki dizinizi de yavaşça bükün.</li>\n<li>Başlangıç durumuna geri dönün.</li>\n<li>Bacakları dönüşümlü olarak tekrarlayın.</li>\n</ol>\n",
+        "description_source": "Başlangıç durumu:\n\nAyaklar kalça genişliğinde açık olacak şekilde düz durun.\n\nAdımlar:\n\n1. 90 derecelik bir açıyla rahatça bükülebilmesi için tek ayakla geriye doğru adım atın.\n2. 90 derecelik açılar oluşturmak için her iki dizinizi de yavaşça bükün.\n3. Başlangıç durumuna geri dönün.\n4. Bacakları dönüşümlü olarak tekrarlayın.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 16,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "ToldYouThat (imported from Feeel)",
+          "Oğuz Ersen (imported from Feeel)",
+          "mondstern (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1752,
+        "uuid": "3e1fdd4f-50cf-4d2f-a06b-a06510c13899",
+        "name": "Umgekehrte Ausfallschritte",
+        "exercise": 999,
+        "description": "<p>Ausgangsposition:</p>\n<p>Gerade stehen, Füße hüftbreit auseinander.</p>\n<p>Schritte:</p>\n<ol>\n<li>Treten Sie mit einem Bein nach hinten, so dass Sie es bequem bis zu einem Winkel von 90 Grad beugen können.</li>\n<li>Beugen Sie langsam beide Knie, um einen 90-Grad-Winkel zu bilden.</li>\n<li>Kehren Sie in die Ausgangsposition zurück.</li>\n<li>Wiederholen, dabei die Beine abwechseln.</li>\n</ol>\n",
+        "description_source": "Ausgangsposition:\n\nGerade stehen, Füße hüftbreit auseinander.\n\nSchritte:\n\n1. Treten Sie mit einem Bein nach hinten, so dass Sie es bequem bis zu einem Winkel von 90 Grad beugen können.\n2. Beugen Sie langsam beide Knie, um einen 90-Grad-Winkel zu bilden.\n3. Kehren Sie in die Ausgangsposition zurück.\n4. Wiederholen, dabei die Beine abwechseln.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 1,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Miroslav Mazel (imported from Feeel)",
+          "mondstern (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1751,
+        "uuid": "b716f69e-10ed-47cb-87f7-3f5f6401032d",
+        "name": "Výpady vzad",
+        "exercise": 999,
+        "description": "<p>Výchozí pozice:</p>\n<p>Stoj rozkročný, chodidla na šířku boků.</p>\n<p>Kroky:</p>\n<ol>\n<li>Udělejte krok vzad jednou nohou tak, abyste ji mohli pohodlně pokrčit do pravého úhlu.</li>\n<li>Pomalu pokrčte obě kolena do úhlu 90 stupňů.</li>\n<li>Vraťte se do výchozí polohy.</li>\n<li>Opakujte, střídejte nohy.</li>\n</ol>\n",
+        "description_source": "Výchozí pozice:\n\nStoj rozkročný, chodidla na šířku boků.\n\nKroky:\n\n1. Udělejte krok vzad jednou nohou tak, abyste ji mohli pohodlně pokrčit do pravého úhlu.\n2. Pomalu pokrčte obě kolena do úhlu 90 stupňů.\n3. Vraťte se do výchozí polohy.\n4. Opakujte, střídejte nohy.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 9,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Miroslav Mazel (imported from Feeel)",
+          "Shimon (imported from Feeel)",
+          "mondstern (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1760,
+        "uuid": "1cbf6999-f2bf-495c-b642-9e9f342a22f1",
+        "name": "Αντίστροφες προβολές ποδιών",
+        "exercise": 999,
+        "description": "<p>Θέση εκκίνησης:</p>\n<p>Σταθείτε ίσια, με τα πόδια ανοιχτά στο πλάτος των γοφών.</p>\n<p>Βήματα:</p>\n<ol>\n<li>Κάντε ένα βήμα προς τα πίσω με το ένα πόδι, ώστε να μπορεί να λυγίσει άνετα σε γωνία 90 μοιρών.</li>\n<li>Λυγίστε αργά και τα δύο γόνατα ώστε να σχηματίσουν γωνία 90 μοιρών.</li>\n<li>Επιστρέψτε στην αρχική θέση.</li>\n<li>Επαναλάβετε, εναλλάσσοντας τα πόδια.</li>\n</ol>\n",
+        "description_source": "Θέση εκκίνησης:\n\nΣταθείτε ίσια, με τα πόδια ανοιχτά στο πλάτος των γοφών.\n\nΒήματα:\n\n1. Κάντε ένα βήμα προς τα πίσω με το ένα πόδι, ώστε να μπορεί να λυγίσει άνετα σε γωνία 90 μοιρών.\n2. Λυγίστε αργά και τα δύο γόνατα ώστε να σχηματίσουν γωνία 90 μοιρών.\n3. Επιστρέψτε στην αρχική θέση.\n4. Επαναλάβετε, εναλλάσσοντας τα πόδια.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 8,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Vangelis Skarmoutsos (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1761,
+        "uuid": "decc1cbd-a6b3-4d1b-b911-d2a6c83bc026",
+        "name": "מכרעים הפוכים",
+        "exercise": 999,
+        "description": "",
+        "description_source": "",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 21,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Omer I.S. (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1762,
+        "uuid": "ac8db9ba-51c2-4aed-a64b-a5945d2d5530",
+        "name": "الطعنات العكسية",
+        "exercise": 999,
+        "description": "<p>وضع البداية:</p>\n<p>الوقوف بشكل مستقيم ، والقدمين متباعدتين.</p>\n<p>الخطوات:</p>\n<ol>\n<li>خطوة للخلف بساق واحدة حتى تتمكن من الانحناء بشكل مريح بزاوية 90 درجة.</li>\n<li>ثني الركبتين ببطء لتشكيل زاوية 90 درجة.</li>\n<li>العودة إلى وضع البداية.</li>\n<li>كرر ، بالتناوب على الساقين.</li>\n</ol>\n",
+        "description_source": "وضع البداية:\n\nالوقوف بشكل مستقيم ، والقدمين متباعدتين.\n\nالخطوات:\n\n1. خطوة للخلف بساق واحدة حتى تتمكن من الانحناء بشكل مريح بزاوية 90 درجة.\n2. ثني الركبتين ببطء لتشكيل زاوية 90 درجة.\n3. العودة إلى وضع البداية.\n4. كرر ، بالتناوب على الساقين.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 17,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Rex_sa (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1763,
+        "uuid": "0cda79d9-db43-4a42-88e6-9290ce255e36",
+        "name": "反向弓步",
+        "exercise": 999,
+        "description": "<p>起始姿势：站直，双脚分开与臀部同宽。</p>\n<p>步骤：</p>\n<ol>\n<li>一条腿向后迈步，使膝盖能舒适地弯曲成90度角。</li>\n<li>慢慢弯曲双膝，双膝均成 90 度角。</li>\n<li>回到起始位置。</li>\n<li>换腿，重复。</li>\n</ol>\n",
+        "description_source": "起始姿势：站直，双脚分开与臀部同宽。\n\n步骤：\n\n1. 一条腿向后迈步，使膝盖能舒适地弯曲成90度角。\n2. 慢慢弯曲双膝，双膝均成 90 度角。\n3. 回到起始位置。\n4. 换腿，重复。",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 24,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Eric (imported from Feeel)",
+          "bxezi (imported from Feeel)",
+          "poi / poipoipoipoipoipoipoipoipoi (imported from Feeel)"
+        ]
+      }
+    ],
+    "variation_group": "c8727770-8ec1-4fe3-ae70-238a9fc46570",
+    "videos": [],
+    "author_history": [],
+    "total_authors_history": [
+      "Gianluca Vespignani (imported from Feeel)",
+      "wger.de",
+      "philip",
+      "Diego Sanguinetti (imported from Feeel)",
+      "Miroslav Mazel (imported from Feeel)",
+      "gbpu (imported from Feeel)",
+      "floris van den bosch (imported from Feeel)",
+      "ToldYouThat (imported from Feeel)",
+      "poi / poipoipoipoipoipoipoipoipoi (imported from Feeel)",
+      "Vinicius Rodrigues (imported from Feeel)",
+      "mondstern (imported from Feeel)",
+      "Milo Ivir (imported from Feeel)",
+      "Marco Galli (imported from Feeel)",
+      "Oğuz Ersen (imported from Feeel)",
+      "bxezi (imported from Feeel)",
+      "albanobattistella (imported from Feeel)",
+      "Eduardo Celino (imported from Feeel)",
+      "Gabriel Tandil (imported from Feeel)",
+      "Rodolfo Candido (imported from Feeel)",
+      "Luis Alfredo Figueroa Bracamontes (imported from Feeel)",
+      "Vangelis Skarmoutsos (imported from Feeel)",
+      "Omer I.S. (imported from Feeel)",
+      "flexagoon (imported from Feeel)",
+      "Rex_sa (imported from Feeel)",
+      "J. Lavoie (imported from Feeel)",
+      "Reza Almanda (imported from Feeel)",
+      "Daan Vervacke (imported from Feeel)",
+      "Shimon (imported from Feeel)",
+      "Eric (imported from Feeel)",
+      "Heimen Stoffels (imported from Feeel)"
+    ]
+  },
+  {
+    "id": 265,
+    "uuid": "ceb0c2d0-06ac-4a49-89e7-8d7b1c1e5672",
+    "created": "2023-08-06T10:17:17.422900+02:00",
+    "last_update": "2025-10-29T20:47:20.312957+01:00",
+    "last_update_global": "2026-10-10T19:23:38.424329+02:00",
+    "category": {
+      "id": 9,
+      "name": "Legs"
+    },
+    "muscles": [
+      {
+        "id": 8,
+        "name": "Gluteus maximus",
+        "name_en": "Glutes",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-8.fbdfb46f3bc0.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-8.605e4e1a0277.svg"
+      }
+    ],
+    "muscles_secondary": [
+      {
+        "id": 11,
+        "name": "Biceps femoris",
+        "name_en": "Hamstrings",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-11.54ef31755917.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-11.a2bc76fe157a.svg"
+      }
+    ],
+    "equipment": [],
+    "license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_author": "tdprice12",
+    "images": [
+      {
+        "id": 712,
+        "uuid": "7528acb4-b2cc-4b75-b6ae-d514cbd4f78b",
+        "exercise": 265,
+        "exercise_uuid": "ceb0c2d0-06ac-4a49-89e7-8d7b1c1e5672",
+        "image": "https://wger.de/media/exercise-images/265/7528acb4-b2cc-4b75-b6ae-d514cbd4f78b.png",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/265/7528acb4-b2cc-4b75-b6ae-d514cbd4f78b.png.200x200_q85.png",
+          "medium": "https://wger.de/media/exercise-images/265/7528acb4-b2cc-4b75-b6ae-d514cbd4f78b.png.400x400_q85.png"
+        },
+        "is_main": true,
+        "style": "4",
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [],
+        "is_ai_generated": false
+      }
+    ],
+    "translations": [
+      {
+        "id": 765,
+        "uuid": "04bb8808-dab8-46a4-8e92-c92c7687ee76",
+        "name": "Brücke Auf Dem Ball",
+        "exercise": 265,
+        "description": "<p>Ausgangsposition: Auf den Rücken legen. Großer Gymnastikball unter die Beine legen und schräg in der Brücke mit angespanntem Körper bleiben.</p>\n<p>Anschließend die Beine bis 90 Grad anwinkeln und wieder absetzten in Ausgangsposition zurück.</p>\n",
+        "description_source": "Ausgangsposition: Auf den Rücken legen. Großer Gymnastikball unter die Beine legen und schräg in der Brücke mit angespanntem Körper bleiben.\n\nAnschließend die Beine bis 90 Grad anwinkeln und wieder absetzten in Ausgangsposition zurück.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 1,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "tdprice12",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "tdprice12",
+          "Konsumopfer"
+        ]
+      },
+      {
+        "id": 408,
+        "uuid": "97ae7d90-a4b2-472c-bf7b-826df674622c",
+        "name": "Glute Bridge",
+        "exercise": 265,
+        "description": "<p>Lie on you back with your hips and knees flexed, feet on the ground. From this position, raise your butt off of the ground to a height where your body makes a straight line from your knees to your shoulders. To make the exercise more intense, you can add weight by letting a barbell rest on your hips as you complete the motion, or you can put your feet on a slightly higher surface such as a step or a bench.</p>\n",
+        "description_source": "Lie on you back with your hips and knees flexed, feet on the ground. From this position, raise your butt off of the ground to a height where your body makes a straight line from your knees to your shoulders. To make the exercise more intense, you can add weight by letting a barbell rest on your hips as you complete the motion, or you can put your feet on a slightly higher surface such as a step or a bench.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 2,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "tdprice12",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "tdprice12"
+        ]
+      },
+      {
+        "id": 4830,
+        "uuid": "fcba8687-7429-4bf4-b7f5-7f3c3f65da4f",
+        "name": "Pont fessier",
+        "exercise": 265,
+        "description": "<p>Allongez-vous sur le dos, les hanches et les genoux fléchis, les pieds au sol. À partir de cette position, soulevez les fessiers du sol jusqu'à ce que votre corps forme une ligne droite des genoux aux épaules. Pour rendre l'exercice plus intense, vous pouvez ajouter du poids en laissant reposer une barre sur vos hanches pendant que vous effectuez le mouvement, ou vous pouvez poser vos pieds sur une surface légèrement plus haute, comme une marche ou un banc.</p>\n",
+        "description_source": "Allongez-vous sur le dos, les hanches et les genoux fléchis, les pieds au sol. À partir de cette position, soulevez les fessiers du sol jusqu'à ce que votre corps forme une ligne droite des genoux aux épaules. Pour rendre l'exercice plus intense, vous pouvez ajouter du poids en laissant reposer une barre sur vos hanches pendant que vous effectuez le mouvement, ou vous pouvez poser vos pieds sur une surface légèrement plus haute, comme une marche ou un banc.",
+        "created": "2026-06-19T18:46:24.392507+02:00",
+        "language": 12,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      },
+      {
+        "id": 4307,
+        "uuid": "e5aa48a6-7590-403e-84b5-7a75f5365cce",
+        "name": "Puente de glúteos",
+        "exercise": 265,
+        "description": "<p>Túmbate boca arriba con las caderas y las rodillas flexionadas y los pies en el suelo. Desde esta posición, eleva los glúteos del suelo hasta una altura en la que tu cuerpo forme una línea recta desde las rodillas hasta los hombros. Para hacer el ejercicio más intenso, puedes añadir peso dejando que una barra repose sobre tus caderas mientras realizas el movimiento, o puedes apoyar los pies sobre una superficie algo más elevada, como un escalón o un banco.</p>\n",
+        "description_source": "Túmbate boca arriba con las caderas y las rodillas flexionadas y los pies en el suelo. Desde esta posición, eleva los glúteos del suelo hasta una altura en la que tu cuerpo forme una línea recta desde las rodillas hasta los hombros. Para hacer el ejercicio más intenso, puedes añadir peso dejando que una barra repose sobre tus caderas mientras realizas el movimiento, o puedes apoyar los pies sobre una superficie algo más elevada, como un escalón o un banco.",
+        "created": "2026-06-19T17:58:39.290420+02:00",
+        "language": 4,
+        "aliases": [
+          {
+            "id": 650,
+            "uuid": "2e1e48a0-543d-470b-b840-274dd90a8f35",
+            "alias": "Puente de cadera"
+          }
+        ],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      },
+      {
+        "id": 5133,
+        "uuid": "180ae6fe-d1c0-40e6-b66c-f06f40b44f4c",
+        "name": "Сідничний місток",
+        "exercise": 265,
+        "description": "<p>Сідничний місток — це базова вправа, спрямована на розвиток великих сідничних м'язів та задньої поверхні стегна. На відміну від сідничного містка на лаві (Hip Thrust), ця варіація виконується безпосередньо на підлозі, що забезпечує меншу амплітуду руху, але дозволяє чудово контролювати напругу м'язів і мінімізувати навантаження на поперек.\nТехніка виконання (за референсом):</p>\n<ol>\n<li>Початкове положення: Ляжте на спину, зігніть ноги в тазостегнових і колінних суглобах, стопи щільно поставте на підлогу.</li>\n<li>Рух угору (концентрична фаза): З цього положення відірвіть сідниці від землі та підніміть таз вгору на таку висоту, щоб ваше тіло утворювало пряму лінію від колін до плечей. У верхній точці максимально стисніть сідниці.</li>\n<li>Рух вниз (ексцентрична фаза): Підконтрольно опустіть таз у вихідне положення, ледь торкаючись підлоги.</li>\n<li>Варіації прогресії: Щоб зробити вправу більш інтенсивною, ви можете додати обтяження, поклавши штангу (або гантель) на стегна під час руху, або поставити стопи на трохи вищу поверхню, наприклад, на степ-платформу чи лаву.</li>\n</ol>\n",
+        "description_source": "Сідничний місток — це базова вправа, спрямована на розвиток великих сідничних м'язів та задньої поверхні стегна. На відміну від сідничного містка на лаві (Hip Thrust), ця варіація виконується безпосередньо на підлозі, що забезпечує меншу амплітуду руху, але дозволяє чудово контролювати напругу м'язів і мінімізувати навантаження на поперек.\nТехніка виконання (за референсом):\n1. Початкове положення: Ляжте на спину, зігніть ноги в тазостегнових і колінних суглобах, стопи щільно поставте на підлогу.\n2. Рух угору (концентрична фаза): З цього положення відірвіть сідниці від землі та підніміть таз вгору на таку висоту, щоб ваше тіло утворювало пряму лінію від колін до плечей. У верхній точці максимально стисніть сідниці.\n3. Рух вниз (ексцентрична фаза): Підконтрольно опустіть таз у вихідне положення, ледь торкаючись підлоги.\n4. Варіації прогресії: Щоб зробити вправу більш інтенсивною, ви можете додати обтяження, поклавши штангу (або гантель) на стегна під час руху, або поставити стопи на трохи вищу поверхню, наприклад, на степ-платформу чи лаву.",
+        "created": "2026-10-10T17:04:44.388645+02:00",
+        "language": 15,
+        "aliases": [
+          {
+            "id": 786,
+            "uuid": "c537ffda-950b-423b-81a3-26f77e01c3c3",
+            "alias": "місток на підлозі"
+          },
+          {
+            "id": 787,
+            "uuid": "f0d16f67-5d4c-4c5e-8f57-ad88e002c994",
+            "alias": "підйом таза лежачи"
+          },
+          {
+            "id": 788,
+            "uuid": "72359040-57da-4f02-8919-393f385adfd5",
+            "alias": "плечовий місток"
+          },
+          {
+            "id": 878,
+            "uuid": "50322bbb-0835-437a-94ea-05bf448ff579",
+            "alias": "піднімання таза з опорою на стопи"
+          },
+          {
+            "id": 879,
+            "uuid": "193ae8d4-7002-4bfd-b0e9-ffc1a39aa107",
+            "alias": "сідничний міст"
+          },
+          {
+            "id": 880,
+            "uuid": "ec4d5831-cb0e-4609-a49b-0910947e0516",
+            "alias": "піднімання таза лежачи"
+          }
+        ],
+        "notes": [
+          {
+            "id": 813,
+            "uuid": "85148f4a-ff3f-4753-8fb8-a93b1d65c0a8",
+            "translation": 5133,
+            "comment": "Штовхайтеся п'ятами — під час підйому таза переносьте всю вагу на п'яти, а не на носки. Це допоможе краще увімкнути саме сідниці, а не квадрицепси."
+          },
+          {
+            "id": 814,
+            "uuid": "4f908408-7424-40a3-8077-bd87fe838d61",
+            "translation": 5133,
+            "comment": "Не вигинайте поперек — у верхній точці не намагайтеся підняти таз занадто високо за рахунок арки в спині. Підкручуйте таз під себе (задній нахил таза), тримаючи прес напруженим."
+          },
+          {
+            "id": 815,
+            "uuid": "1fafc07a-bbeb-4b8d-9341-a9bf459ef422",
+            "translation": 5133,
+            "comment": "Слідкуйте за колінами — коліна не повинні завалюватися всередину або сильно розходитися в сторони; тримайте їх паралельно стопам."
+          }
+        ],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "aom44ja6w@mozmail.com",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "aom44ja6w@mozmail.com"
+        ]
+      }
+    ],
+    "variation_group": "df253492-1fa4-407a-aa2c-1a19a5b30925",
+    "videos": [],
+    "author_history": [
+      "tdprice12"
+    ],
+    "total_authors_history": [
+      "wger.de",
+      "aom44ja6w@mozmail.com",
+      "Konsumopfer",
+      "tdprice12"
+    ]
+  },
+  {
+    "id": 458,
+    "uuid": "c9e57bbe-e839-44c6-861d-1c8dd2845e36",
+    "created": "2023-08-06T10:17:17.422900+02:00",
+    "last_update": "2024-01-17T11:33:38.076893+01:00",
+    "last_update_global": "2026-10-10T17:06:12.972143+02:00",
+    "category": {
+      "id": 10,
+      "name": "Abs"
+    },
+    "muscles": [
+      {
+        "id": 14,
+        "name": "Obliquus externus abdominis",
+        "name_en": "",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-14.153978038d0b.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-14.afd582849ae9.svg"
+      },
+      {
+        "id": 6,
+        "name": "Rectus abdominis",
+        "name_en": "Abs",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-6.592f938fa8c7.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-6.370f77c2860e.svg"
+      }
+    ],
+    "muscles_secondary": [
+      {
+        "id": 1,
+        "name": "Biceps brachii",
+        "name_en": "Biceps",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-1.8790f8a0b3b9.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-1.e08c58a194b9.svg"
+      },
+      {
+        "id": 10,
+        "name": "Quadriceps femoris",
+        "name_en": "Quads",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-10.b1445ea1acf6.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-10.55e36d852778.svg"
+      },
+      {
+        "id": 5,
+        "name": "Triceps brachii",
+        "name_en": "Triceps",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-5.8a2b934b5486.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-5.68eb84d675a5.svg"
+      }
+    ],
+    "equipment": [
+      {
+        "id": 7,
+        "name": "none (bodyweight exercise)"
+      }
+    ],
+    "license": {
+      "id": 1,
+      "full_name": " Creative Commons Attribution Share Alike 3",
+      "short_name": "CC-BY-SA 3",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+    },
+    "license_author": "YYCfit / BFad07",
+    "images": [
+      {
+        "id": 346,
+        "uuid": "b7bd9c28-9f1d-4647-bd17-ab6a3adf5770",
+        "exercise": 458,
+        "exercise_uuid": "c9e57bbe-e839-44c6-861d-1c8dd2845e36",
+        "image": "https://wger.de/media/exercise-images/458/b7bd9c28-9f1d-4647-bd17-ab6a3adf5770.png",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/458/b7bd9c28-9f1d-4647-bd17-ab6a3adf5770.png.200x200_q85.png",
+          "medium": "https://wger.de/media/exercise-images/458/b7bd9c28-9f1d-4647-bd17-ab6a3adf5770.png.400x400_q85.png"
+        },
+        "is_main": true,
+        "style": "4",
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "utkb",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "utkb"
+        ],
+        "is_ai_generated": false
+      },
+      {
+        "id": 347,
+        "uuid": "902e6836-394e-458b-b94e-101d714294e2",
+        "exercise": 458,
+        "exercise_uuid": "c9e57bbe-e839-44c6-861d-1c8dd2845e36",
+        "image": "https://wger.de/media/exercise-images/458/902e6836-394e-458b-b94e-101d714294e2.png",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/458/902e6836-394e-458b-b94e-101d714294e2.png.200x200_q85.png",
+          "medium": "https://wger.de/media/exercise-images/458/902e6836-394e-458b-b94e-101d714294e2.png.400x400_q85.png"
+        },
+        "is_main": false,
+        "style": "4",
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "utkb",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "utkb"
+        ],
+        "is_ai_generated": false
+      },
+      {
+        "id": 348,
+        "uuid": "d1ca4a79-f299-4e70-a391-3e9526c3b141",
+        "exercise": 458,
+        "exercise_uuid": "c9e57bbe-e839-44c6-861d-1c8dd2845e36",
+        "image": "https://wger.de/media/exercise-images/458/d1ca4a79-f299-4e70-a391-3e9526c3b141.png",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/458/d1ca4a79-f299-4e70-a391-3e9526c3b141.png.200x200_q85.png",
+          "medium": "https://wger.de/media/exercise-images/458/d1ca4a79-f299-4e70-a391-3e9526c3b141.png.400x400_q85.png"
+        },
+        "is_main": false,
+        "style": "4",
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "utkb",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "utkb"
+        ],
+        "is_ai_generated": false
+      },
+      {
+        "id": 349,
+        "uuid": "b180ce8b-a2c2-40da-924f-998d97aebb63",
+        "exercise": 458,
+        "exercise_uuid": "c9e57bbe-e839-44c6-861d-1c8dd2845e36",
+        "image": "https://wger.de/media/exercise-images/458/b180ce8b-a2c2-40da-924f-998d97aebb63.png",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/458/b180ce8b-a2c2-40da-924f-998d97aebb63.png.200x200_q85.png",
+          "medium": "https://wger.de/media/exercise-images/458/b180ce8b-a2c2-40da-924f-998d97aebb63.png.400x400_q85.png"
+        },
+        "is_main": false,
+        "style": "4",
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "utkb",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "utkb"
+        ],
+        "is_ai_generated": false
+      },
+      {
+        "id": 350,
+        "uuid": "167db646-9acb-4426-a383-c7e7dc92e3ec",
+        "exercise": 458,
+        "exercise_uuid": "c9e57bbe-e839-44c6-861d-1c8dd2845e36",
+        "image": "https://wger.de/media/exercise-images/458/167db646-9acb-4426-a383-c7e7dc92e3ec.png",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/458/167db646-9acb-4426-a383-c7e7dc92e3ec.png.200x200_q85.png",
+          "medium": "https://wger.de/media/exercise-images/458/167db646-9acb-4426-a383-c7e7dc92e3ec.png.400x400_q85.png"
+        },
+        "is_main": false,
+        "style": "4",
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "utkb",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "utkb"
+        ],
+        "is_ai_generated": false
+      },
+      {
+        "id": 351,
+        "uuid": "e13f92a4-69ae-4043-ae1f-70f155a53024",
+        "exercise": 458,
+        "exercise_uuid": "c9e57bbe-e839-44c6-861d-1c8dd2845e36",
+        "image": "https://wger.de/media/exercise-images/458/e13f92a4-69ae-4043-ae1f-70f155a53024.png",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/458/e13f92a4-69ae-4043-ae1f-70f155a53024.png.200x200_q85.png",
+          "medium": "https://wger.de/media/exercise-images/458/e13f92a4-69ae-4043-ae1f-70f155a53024.png.400x400_q85.png"
+        },
+        "is_main": false,
+        "style": "4",
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "utkb",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "utkb"
+        ],
+        "is_ai_generated": false
+      },
+      {
+        "id": 352,
+        "uuid": "bce9a15d-d080-4fb0-bc30-f80778b38793",
+        "exercise": 458,
+        "exercise_uuid": "c9e57bbe-e839-44c6-861d-1c8dd2845e36",
+        "image": "https://wger.de/media/exercise-images/458/bce9a15d-d080-4fb0-bc30-f80778b38793.png",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/458/bce9a15d-d080-4fb0-bc30-f80778b38793.png.200x200_q85.png",
+          "medium": "https://wger.de/media/exercise-images/458/bce9a15d-d080-4fb0-bc30-f80778b38793.png.400x400_q85.png"
+        },
+        "is_main": false,
+        "style": "4",
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "utkb",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "utkb"
+        ],
+        "is_ai_generated": false
+      },
+      {
+        "id": 353,
+        "uuid": "2c43d623-5898-4669-b5f8-eb3e1c38cd29",
+        "exercise": 458,
+        "exercise_uuid": "c9e57bbe-e839-44c6-861d-1c8dd2845e36",
+        "image": "https://wger.de/media/exercise-images/458/2c43d623-5898-4669-b5f8-eb3e1c38cd29.png",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/458/2c43d623-5898-4669-b5f8-eb3e1c38cd29.png.200x200_q85.png",
+          "medium": "https://wger.de/media/exercise-images/458/2c43d623-5898-4669-b5f8-eb3e1c38cd29.png.400x400_q85.png"
+        },
+        "is_main": false,
+        "style": "4",
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "utkb",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "utkb"
+        ],
+        "is_ai_generated": false
+      },
+      {
+        "id": 354,
+        "uuid": "122735cf-f940-4de8-aa30-49a1da148319",
+        "exercise": 458,
+        "exercise_uuid": "c9e57bbe-e839-44c6-861d-1c8dd2845e36",
+        "image": "https://wger.de/media/exercise-images/458/122735cf-f940-4de8-aa30-49a1da148319.png",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/458/122735cf-f940-4de8-aa30-49a1da148319.png.200x200_q85.png",
+          "medium": "https://wger.de/media/exercise-images/458/122735cf-f940-4de8-aa30-49a1da148319.png.400x400_q85.png"
+        },
+        "is_main": false,
+        "style": "4",
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "utkb",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "utkb"
+        ],
+        "is_ai_generated": false
+      }
+    ],
+    "translations": [
+      {
+        "id": 1403,
+        "uuid": "646eea8d-359b-4f68-ba73-c76cdcb3fd08",
+        "name": "Izdržaj na podlakticama",
+        "exercise": 458,
+        "description": "",
+        "description_source": "",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 22,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Milo Ivir (imported from Feeel)",
+          "YYCfit / BFad07"
+        ]
+      },
+      {
+        "id": 1405,
+        "uuid": "f5e1634a-2b8c-40cf-a080-e7dadfb4597b",
+        "name": "Onderarmplanken",
+        "exercise": 458,
+        "description": "<p>Startpositie:</p>\n<ol>\n<li>Ga op z'n hondjes zitten.Buig je armen en zet je schouders gelijk met je ellebogen.Je rug en de rest van je lichaam moeten gestrekt zijn.</li>\n</ol>\n<p>Stappen:</p>\n<ol>\n<li>Houd deze positie vast.</li>\n</ol>\n",
+        "description_source": "Startpositie:\n\n1. Ga op z'n hondjes zitten.Buig je armen en zet je schouders gelijk met je ellebogen.Je rug en de rest van je lichaam moeten gestrekt zijn.\n\nStappen:\n\n1. Houd deze positie vast.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 6,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "J. Lavoie (imported from Feeel)",
+          "floris van den bosch (imported from Feeel)",
+          "YYCfit / BFad07",
+          "Daan Vervacke (imported from Feeel)",
+          "mondstern (imported from Feeel)",
+          "Heimen Stoffels (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1399,
+        "uuid": "8664d4b1-5a15-420f-a127-e4159ed14141",
+        "name": "Papan lengan bawah",
+        "exercise": 458,
+        "description": "<p>Posisi awal:</p>\n<ol>\n<li>Mulai dengan posisi merangkak.Lengan harus ditekuk pada sisi kanan, dengan bahu tepat di atas siku.Punggung harus lurus, seluruh tubuh dalam garis lurus.</li>\n</ol>\n<p>Langkah:</p>\n<ol>\n<li>Tahan posisi ini.</li>\n</ol>\n",
+        "description_source": "Posisi awal:\n\n1. Mulai dengan posisi merangkak.Lengan harus ditekuk pada sisi kanan, dengan bahu tepat di atas siku.Punggung harus lurus, seluruh tubuh dalam garis lurus.\n\nLangkah:\n\n1. Tahan posisi ini.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 23,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "mondstern (imported from Feeel)",
+          "Reza Almanda (imported from Feeel)",
+          "YYCfit / BFad07"
+        ]
+      },
+      {
+        "id": 1401,
+        "uuid": "96ba2610-dd8b-490b-8583-5dc7ef871c02",
+        "name": "Plancha de antebrazo",
+        "exercise": 458,
+        "description": "<p>Posición de salida:</p>\n<ol>\n<li>Empiece a cuatro patas.Los brazos deben estar doblados en ángulo recto, con los hombros justo sobre los codos.La espalda debe estar recta, todo el cuerpo en línea recta.</li>\n</ol>\n<p>Pasos:</p>\n<ol>\n<li>Mantenga esta posición.</li>\n</ol>\n",
+        "description_source": "Posición de salida:\n\n1. Empiece a cuatro patas.Los brazos deben estar doblados en ángulo recto, con los hombros justo sobre los codos.La espalda debe estar recta, todo el cuerpo en línea recta.\n\nPasos:\n\n1. Mantenga esta posición.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 4,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Gabriel Tandil (imported from Feeel)",
+          "Diego Sanguinetti (imported from Feeel)",
+          "Luis Alfredo Figueroa Bracamontes (imported from Feeel)",
+          "YYCfit / BFad07",
+          "mondstern (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1402,
+        "uuid": "856f1be8-be80-4498-a3fe-16c45833b071",
+        "name": "Planche pour les avant-bras",
+        "exercise": 458,
+        "description": "<p>Position de départ :</p>\n<ol>\n<li>Commencez à quatre pattes.Les bras doivent être pliés à angle droit, les épaules au-dessus des coudes.Le dos doit être droit, le corps entier en ligne droite.</li>\n</ol>\n<p>Étapes :</p>\n<ol>\n<li>Maintenez cette position.</li>\n</ol>\n",
+        "description_source": "Position de départ :\n\n1. Commencez à quatre pattes.Les bras doivent être pliés à angle droit, les épaules au-dessus des coudes.Le dos doit être droit, le corps entier en ligne droite.\n\nÉtapes :\n\n1. Maintenez cette position.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 12,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Maxime Leroy (imported from Feeel)",
+          "Miroslav Mazel (imported from Feeel)",
+          "J. Lavoie (imported from Feeel)",
+          "Clément Mondon (imported from Feeel)",
+          "YYCfit / BFad07",
+          "Jonathan D. (imported from Feeel)",
+          "mondstern (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 238,
+        "uuid": "7729ffe5-a896-4deb-80e0-f4e6163c0c09",
+        "name": "Plank",
+        "exercise": 458,
+        "description": "<p>Get into a position on the floor supporting your weight on your forearms and toes. Arms are bent and directly below the shoulder.</p>\n<p>Keep your body straight at all times and hold this position as long as possible. To increase difficulty an arm or leg can be raised while performing this exercise.</p>\n",
+        "description_source": "Get into a position on the floor supporting your weight on your forearms and toes. Arms are bent and directly below the shoulder.\n\nKeep your body straight at all times and hold this position as long as possible. To increase difficulty an arm or leg can be raised while performing this exercise.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 2,
+        "aliases": [],
+        "notes": [
+          {
+            "id": 382,
+            "uuid": "681c1e7f-717f-4e9c-8d4b-13eb28e7a371",
+            "translation": 238,
+            "comment": "Keep your body straight at all times"
+          }
+        ],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "YYCfit / BFad07"
+        ]
+      },
+      {
+        "id": 417,
+        "uuid": "257cdb33-ba8b-410a-9396-5132b08dc912",
+        "name": "Plank",
+        "exercise": 458,
+        "description": "<p>Mit dem Bauch auf den Boden legen und den Körper mit Unterarmen und Zehen abstützen. Beine, Rücken und Kopf sollten eine gerade Linie bilden.</p>\n",
+        "description_source": "Mit dem Bauch auf den Boden legen und den Körper mit Unterarmen und Zehen abstützen. Beine, Rücken und Kopf sollten eine gerade Linie bilden.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 1,
+        "aliases": [
+          {
+            "id": 552,
+            "uuid": "90b583d1-c66c-455f-8fd4-17b6d2ea1e43",
+            "alias": "Unterarmstütze"
+          }
+        ],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Sepplx",
+          "YYCfit / BFad07"
+        ]
+      },
+      {
+        "id": 1245,
+        "uuid": "21f273f1-2ba2-42f1-a3b9-50719f5093d1",
+        "name": "Plank",
+        "exercise": 458,
+        "description": "<p>Mettiti in posizione sul pavimento sostenendo il tuo peso sugli avambracci e sulle dita dei piedi. Le braccia sono piegate e direttamente sotto la spalla.\nTieni il corpo sempre dritto e mantieni questa posizione il più a lungo possibile. Per aumentare la difficoltà, è possibile sollevare un braccio o una gamba durante l'esecuzione di questo esercizio.</p>\n",
+        "description_source": "Mettiti in posizione sul pavimento sostenendo il tuo peso sugli avambracci e sulle dita dei piedi. Le braccia sono piegate e direttamente sotto la spalla.\nTieni il corpo sempre dritto e mantieni questa posizione il più a lungo possibile. Per aumentare la difficoltà, è possibile sollevare un braccio o una gamba durante l'esecuzione di questo esercizio.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 13,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "clafal",
+          "YYCfit / BFad07"
+        ]
+      },
+      {
+        "id": 1406,
+        "uuid": "10fa16c9-4a15-45a9-bc8b-e93706a6bb88",
+        "name": "Prancha horizontal",
+        "exercise": 458,
+        "description": "<p>Posição inicial:</p>\n<ol>\n<li>Inicie na posição de quatro.Os braços devem dobrar-se em um ângulo reto, com os ombro alinhados aos cotovelos.As costas devem estar direitas, com todo o corpo em linha reta.</li>\n</ol>\n<p>Passos:</p>\n<ol>\n<li>Mantenha essa posição.</li>\n</ol>\n",
+        "description_source": "Posição inicial:\n\n1. Inicie na posição de quatro.Os braços devem dobrar-se em um ângulo reto, com os ombro alinhados aos cotovelos.As costas devem estar direitas, com todo o corpo em linha reta.\n\nPassos:\n\n1. Mantenha essa posição.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 7,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Eduardo Celino (imported from Feeel)",
+          "Rodolfo Candido (imported from Feeel)",
+          "flexagoon (imported from Feeel)",
+          "gbpu (imported from Feeel)",
+          "YYCfit / BFad07",
+          "Vinicius Rodrigues (imported from Feeel)",
+          "mondstern (imported from Feeel)"
+        ]
+      },
+      {
+        "id": 1400,
+        "uuid": "f71d743e-7748-43b6-9049-6c67d6521ab3",
+        "name": "Prkno na předloktí",
+        "exercise": 458,
+        "description": "<p>Výchozí pozice:</p>\n<ol>\n<li>Začněte na všech čtyřech.Paže by měly být pokrčené v pravém úhlu, ramena přímo nad lokty.Záda by měla být rovná, celé tělo v přímce.</li>\n</ol>\n<p>Kroky:</p>\n<ol>\n<li>Vydržte v této poloze.</li>\n</ol>\n",
+        "description_source": "Výchozí pozice:\n\n1. Začněte na všech čtyřech.Paže by měly být pokrčené v pravém úhlu, ramena přímo nad lokty.Záda by měla být rovná, celé tělo v přímce.\n\nKroky:\n\n1. Vydržte v této poloze.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 9,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Miroslav Mazel (imported from Feeel)",
+          "Shimon (imported from Feeel)",
+          "mondstern (imported from Feeel)",
+          "YYCfit / BFad07"
+        ]
+      },
+      {
+        "id": 1407,
+        "uuid": "29bce35b-de9b-4b11-91be-1068b6fbd3c2",
+        "name": "Ön kol plank hareketi",
+        "exercise": 458,
+        "description": "<p>Başlangıç durumu:</p>\n<ol>\n<li>Dört ayak üzerinde başlayın.Kollar, omuzlar dirseklerin tam üzerinde olacak şekilde dik açıyla bükülmelidir.Sırt düz olmalı, tüm vücut düz bir çizgide olmalıdır.</li>\n</ol>\n<p>Adımlar:</p>\n<ol>\n<li>Bu durumda kalın.</li>\n</ol>\n",
+        "description_source": "Başlangıç durumu:\n\n1. Dört ayak üzerinde başlayın.Kollar, omuzlar dirseklerin tam üzerinde olacak şekilde dik açıyla bükülmelidir.Sırt düz olmalı, tüm vücut düz bir çizgide olmalıdır.\n\nAdımlar:\n\n1. Bu durumda kalın.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 16,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "ToldYouThat (imported from Feeel)",
+          "Oğuz Ersen (imported from Feeel)",
+          "mondstern (imported from Feeel)",
+          "YYCfit / BFad07"
+        ]
+      },
+      {
+        "id": 1408,
+        "uuid": "51fd6b7a-1e57-4c0e-9a89-fdae47a4c9e7",
+        "name": "Σανίδα πήχη",
+        "exercise": 458,
+        "description": "<p>Θέση εκκίνησης:</p>\n<ol>\n<li>Ξεκινήστε στα τέσσερα.Οι βραχίονες πρέπει να λυγίζουν σε ορθή γωνία, με τους ώμους ακριβώς πάνω από τους αγκώνες.Η πλάτη πρέπει να είναι ίσια, όλο το σώμα σε ευθεία γραμμή.</li>\n</ol>\n<p>Βήματα:</p>\n<ol>\n<li>Κρατήστε αυτή τη θέση.</li>\n</ol>\n",
+        "description_source": "Θέση εκκίνησης:\n\n1. Ξεκινήστε στα τέσσερα.Οι βραχίονες πρέπει να λυγίζουν σε ορθή γωνία, με τους ώμους ακριβώς πάνω από τους αγκώνες.Η πλάτη πρέπει να είναι ίσια, όλο το σώμα σε ευθεία γραμμή.\n\nΒήματα:\n\n1. Κρατήστε αυτή τη θέση.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 8,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Vangelis Skarmoutsos (imported from Feeel)",
+          "YYCfit / BFad07"
+        ]
+      },
+      {
+        "id": 1409,
+        "uuid": "0ec86e96-9e41-438b-a878-d8a6082e0da7",
+        "name": "Планка",
+        "exercise": 458,
+        "description": "",
+        "description_source": "",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 5,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "flexagoon (imported from Feeel)",
+          "Александр Барышников (imported from Feeel)",
+          "YYCfit / BFad07"
+        ]
+      },
+      {
+        "id": 5134,
+        "uuid": "19ade070-045e-4edf-9d9c-ee22bc655671",
+        "name": "Планка",
+        "exercise": 458,
+        "description": "<p>Планка — це статична вправа, яка навантажує прямий та поперечний м'язи преса, м'язи-розгиначі хребта, сідниці, а також дельтоподібні та грудні м'язи. Завдяки відсутності динамічного руху, вона вчить м'язи кору ефективно стабілізувати хребет і таз під навантаженням.\nТехніка виконання (за референсом):</p>\n<ol>\n<li>Початкове положення: Прийміть упор лежачи на підлозі, перенісши вагу тіла на передпліччя та носки ніг. Руки зігнуті в ліктях під кутом 90 градусів і розташовані чітко під плечовими суглобами.</li>\n<li>Утримання позиції: Постійно тримайте тіло ідеально прямим (від голови до п'ят) і залишайтеся в цьому положенні якомога довше.</li>\n<li>Прогресія ускладнення: Щоб збільшити рівень складності, під час виконання вправи можна почергово піднімати одну руку або ногу.</li>\n</ol>\n",
+        "description_source": "Планка — це статична вправа, яка навантажує прямий та поперечний м'язи преса, м'язи-розгиначі хребта, сідниці, а також дельтоподібні та грудні м'язи. Завдяки відсутності динамічного руху, вона вчить м'язи кору ефективно стабілізувати хребет і таз під навантаженням.\nТехніка виконання (за референсом):\n1. Початкове положення: Прийміть упор лежачи на підлозі, перенісши вагу тіла на передпліччя та носки ніг. Руки зігнуті в ліктях під кутом 90 градусів і розташовані чітко під плечовими суглобами.\n2. Утримання позиції: Постійно тримайте тіло ідеально прямим (від голови до п'ят) і залишайтеся в цьому положенні якомога довше.\n3. Прогресія ускладнення: Щоб збільшити рівень складності, під час виконання вправи можна почергово піднімати одну руку або ногу.",
+        "created": "2026-10-10T17:05:58.520466+02:00",
+        "language": 15,
+        "aliases": [
+          {
+            "id": 789,
+            "uuid": "ada87495-bad2-45fb-b376-edeb0ad7c1c6",
+            "alias": "класична планка"
+          },
+          {
+            "id": 790,
+            "uuid": "e9d9e1d2-435c-4589-99d0-80ee2e42d472",
+            "alias": "планка на передпліччях"
+          },
+          {
+            "id": 791,
+            "uuid": "22ec3951-00d8-451e-af91-5ba38afd3015",
+            "alias": "ізометричне утримання корпусу"
+          }
+        ],
+        "notes": [
+          {
+            "id": 816,
+            "uuid": "7128a955-239a-4850-8649-4c3526a92947",
+            "translation": 5134,
+            "comment": "Тримайте тіло прямо — як зазначено в референсі, ваше тіло повинно утворювати суцільну пряму лінію. Не дозволяйте попереку провисати донизу і не піднімайте сідниці занадто високо вгору."
+          },
+          {
+            "id": 817,
+            "uuid": "5d89d48d-e3b1-4e79-94d6-acb940da8264",
+            "translation": 5134,
+            "comment": "Активно підкручуйте таз — стискайте сідниці та напружуйте прес, ніби намагаєтеся підтягнути лобкову кістку до пупка (задній нахил таза). Це зніме шкідливу напругу з попереку."
+          },
+          {
+            "id": 818,
+            "uuid": "b79c0d58-7172-4023-ad28-91726c5df3d9",
+            "translation": 5134,
+            "comment": "Не провисайте в плечах — потужно штовхайте підлогу ліктями вгору, округляючи простір між лопатками (протракція лопаток), щоб захистити плечові суглоби."
+          }
+        ],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "aom44ja6w@mozmail.com",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "aom44ja6w@mozmail.com"
+        ]
+      },
+      {
+        "id": 1410,
+        "uuid": "0c4e80b8-993b-4669-a24d-b9407767dbca",
+        "name": "פלאנק",
+        "exercise": 458,
+        "description": "",
+        "description_source": "",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 21,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Omer I.S. (imported from Feeel)",
+          "YYCfit / BFad07"
+        ]
+      },
+      {
+        "id": 1411,
+        "uuid": "f0f0f53f-307f-429f-b59b-4f779255f011",
+        "name": "لوح الساعد",
+        "exercise": 458,
+        "description": "<p>وضع البداية:</p>\n<ol>\n<li>ابدأ بيديك وساقيك على الارض.يجب ثني الذراعين بزاوية قائمة مع وضع الكتفين فوق المرفقين.يجب أن يكون الظهر مستقيمًا والجسم كله في خط مستقيم.</li>\n</ol>\n<p>خطوات:</p>\n<ol>\n<li>الثبوت على هذا الوضع.</li>\n</ol>\n",
+        "description_source": "وضع البداية:\n\n1. ابدأ بيديك وساقيك على الارض.يجب ثني الذراعين بزاوية قائمة مع وضع الكتفين فوق المرفقين.يجب أن يكون الظهر مستقيمًا والجسم كله في خط مستقيم.\n\nخطوات:\n\n1. الثبوت على هذا الوضع.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 17,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Rex_sa (imported from Feeel)",
+          "YYCfit / BFad07"
+        ]
+      },
+      {
+        "id": 1412,
+        "uuid": "a7305878-947c-43d6-b645-d41e44971a1c",
+        "name": "平板支撑",
+        "exercise": 458,
+        "description": "<p>起始姿势：</p>\n<ol>\n<li>四肢着地。手臂弯曲成直角，肩部应该正好在肘部上方。背部挺直，整个身体在一条直线上。</li>\n</ol>\n<p>步骤：</p>\n<ol>\n<li>保持该姿势。</li>\n</ol>\n",
+        "description_source": "起始姿势：\n\n1. 四肢着地。手臂弯曲成直角，肩部应该正好在肘部上方。背部挺直，整个身体在一条直线上。\n\n步骤：\n\n1. 保持该姿势。",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 24,
+        "aliases": [],
+        "notes": [],
+        "license": 1,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "YYCfit / BFad07",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Eric (imported from Feeel)",
+          "bxezi (imported from Feeel)",
+          "poi / poipoipoipoipoipoipoipoipoi (imported from Feeel)",
+          "YYCfit / BFad07"
+        ]
+      }
+    ],
+    "variation_group": "35343f78-00cf-4b34-9f50-7f45d37555ca",
+    "videos": [],
+    "author_history": [
+      "YYCfit / BFad07"
+    ],
+    "total_authors_history": [
+      "clafal",
+      "Maxime Leroy (imported from Feeel)",
+      "Miroslav Mazel (imported from Feeel)",
+      "gbpu (imported from Feeel)",
+      "YYCfit / BFad07",
+      "ToldYouThat (imported from Feeel)",
+      "Jonathan D. (imported from Feeel)",
+      "Milo Ivir (imported from Feeel)",
+      "Oğuz Ersen (imported from Feeel)",
+      "bxezi (imported from Feeel)",
+      "Rodolfo Candido (imported from Feeel)",
+      "Vangelis Skarmoutsos (imported from Feeel)",
+      "Luis Alfredo Figueroa Bracamontes (imported from Feeel)",
+      "Александр Барышников (imported from Feeel)",
+      "Shimon (imported from Feeel)",
+      "utkb",
+      "aom44ja6w@mozmail.com",
+      "Eric (imported from Feeel)",
+      "Diego Sanguinetti (imported from Feeel)",
+      "floris van den bosch (imported from Feeel)",
+      "poi / poipoipoipoipoipoipoipoipoi (imported from Feeel)",
+      "Vinicius Rodrigues (imported from Feeel)",
+      "mondstern (imported from Feeel)",
+      "Eduardo Celino (imported from Feeel)",
+      "Gabriel Tandil (imported from Feeel)",
+      "Rex_sa (imported from Feeel)",
+      "Omer I.S. (imported from Feeel)",
+      "flexagoon (imported from Feeel)",
+      "J. Lavoie (imported from Feeel)",
+      "Reza Almanda (imported from Feeel)",
+      "Clément Mondon (imported from Feeel)",
+      "Daan Vervacke (imported from Feeel)",
+      "Sepplx",
+      "Heimen Stoffels (imported from Feeel)"
+    ]
+  },
+  {
+    "id": 1572,
+    "uuid": "6349365e-e901-4280-a1b7-65734986f47d",
+    "created": "2025-07-09T21:04:29.327521+02:00",
+    "last_update": "2025-07-09T21:04:29.327538+02:00",
+    "last_update_global": "2026-06-19T18:54:14.941101+02:00",
+    "category": {
+      "id": 10,
+      "name": "Abs"
+    },
+    "muscles": [
+      {
+        "id": 6,
+        "name": "Rectus abdominis",
+        "name_en": "Abs",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-6.592f938fa8c7.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-6.370f77c2860e.svg"
+      }
+    ],
+    "muscles_secondary": [
+      {
+        "id": 2,
+        "name": "Anterior deltoid",
+        "name_en": "Shoulders",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-2.e1e1205a3202.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-2.74ea636ad97b.svg"
+      },
+      {
+        "id": 8,
+        "name": "Gluteus maximus",
+        "name_en": "Glutes",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-8.fbdfb46f3bc0.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-8.605e4e1a0277.svg"
+      }
+    ],
+    "equipment": [
+      {
+        "id": 7,
+        "name": "none (bodyweight exercise)"
+      }
+    ],
+    "license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_author": "Settebello",
+    "images": [
+      {
+        "id": 545,
+        "uuid": "3d14e761-a73d-49da-8804-f3016a7573ff",
+        "exercise": 1572,
+        "exercise_uuid": "6349365e-e901-4280-a1b7-65734986f47d",
+        "image": "https://wger.de/media/exercise-images/1572/3d14e761-a73d-49da-8804-f3016a7573ff.png",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/1572/3d14e761-a73d-49da-8804-f3016a7573ff.png.200x200_q85.jpg",
+          "medium": "https://wger.de/media/exercise-images/1572/3d14e761-a73d-49da-8804-f3016a7573ff.png.400x400_q85.jpg"
+        },
+        "is_main": true,
+        "style": "4",
+        "license": 2,
+        "license_title": "Bird Dog",
+        "license_object_url": "",
+        "license_author": "Settebello",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Settebello"
+        ],
+        "is_ai_generated": false
+      }
+    ],
+    "translations": [
+      {
+        "id": 4700,
+        "uuid": "24373026-59b4-4af7-b9f7-cefa24e147dc",
+        "name": "Bird Dog",
+        "exercise": 1572,
+        "description": "<p>Le Bird Dog est un exercice de stabilité du tronc qui améliore l'équilibre, la coordination et l'alignement de la colonne vertébrale. C'est un mouvement à faible impact, idéal pour renforcer la chaîne postérieure et améliorer le contrôle fonctionnel global.</p>\n<ol>\n<li>Commencez à quatre pattes, les mains sous les épaules et les genoux sous les hanches, en gardant la colonne en position neutre.</li>\n<li>Tendez simultanément le bras droit vers l'avant et la jambe gauche vers l'arrière, en gardant les hanches bien parallèles.</li>\n<li>Marquez une courte pause en pleine extension tout en engageant les abdominaux et les fessiers.</li>\n<li>Revenez à la position de départ et répétez du côté opposé</li>\n</ol>\n",
+        "description_source": "Le Bird Dog est un exercice de stabilité du tronc qui améliore l'équilibre, la coordination et l'alignement de la colonne vertébrale. C'est un mouvement à faible impact, idéal pour renforcer la chaîne postérieure et améliorer le contrôle fonctionnel global.\n\n1. Commencez à quatre pattes, les mains sous les épaules et les genoux sous les hanches, en gardant la colonne en position neutre.\n2. Tendez simultanément le bras droit vers l'avant et la jambe gauche vers l'arrière, en gardant les hanches bien parallèles.\n3. Marquez une courte pause en pleine extension tout en engageant les abdominaux et les fessiers.\n4. Revenez à la position de départ et répétez du côté opposé",
+        "created": "2026-06-19T18:45:17.036025+02:00",
+        "language": 12,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      },
+      {
+        "id": 2520,
+        "uuid": "90e05e5e-c839-47d3-9a23-ed01ca86d2cd",
+        "name": "Bird Dog",
+        "exercise": 1572,
+        "description": "<p>The Bird Dog is a core stability exercise that enhances balance, coordination, and spinal alignment. It’s a low-impact movement ideal for strengthening the posterior chain and improving overall functional control.</p>\n<ol>\n<li>Begin on all fours with hands under shoulders and knees under hips, keeping your spine neutral.</li>\n<li>Extend your right arm forward and left leg backward simultaneously, keeping hips square.</li>\n<li>Pause briefly at full extension while engaging your core and glutes.</li>\n<li>Return to the starting position and repeat on the opposite side</li>\n</ol>\n",
+        "description_source": "The Bird Dog is a core stability exercise that enhances balance, coordination, and spinal alignment. It’s a low-impact movement ideal for strengthening the posterior chain and improving overall functional control.\n\n1. Begin on all fours with hands under shoulders and knees under hips, keeping your spine neutral.\n2. Extend your right arm forward and left leg backward simultaneously, keeping hips square.\n3. Pause briefly at full extension while engaging your core and glutes.\n4. Return to the starting position and repeat on the opposite side",
+        "created": "2025-07-09T21:04:29.636982+02:00",
+        "language": 2,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "Settebello",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Settebello"
+        ]
+      },
+      {
+        "id": 4083,
+        "uuid": "711c71da-56ef-453d-ab0f-afcaec699e0c",
+        "name": "Bird Dog",
+        "exercise": 1572,
+        "description": "<p>El Bird Dog es un ejercicio de estabilidad del core que mejora el equilibrio, la coordinación y la alineación de la columna. Es un movimiento de bajo impacto, ideal para fortalecer la cadena posterior y mejorar el control funcional general.</p>\n<ol>\n<li>Colócate a cuatro patas con las manos bajo los hombros y las rodillas bajo las caderas, manteniendo la columna neutra.</li>\n<li>Extiende el brazo derecho hacia delante y la pierna izquierda hacia atrás a la vez, manteniendo las caderas niveladas.</li>\n<li>Haz una breve pausa en la extensión completa mientras activas el core y los glúteos.</li>\n<li>Vuelve a la posición inicial y repite por el lado contrario</li>\n</ol>\n",
+        "description_source": "El Bird Dog es un ejercicio de estabilidad del core que mejora el equilibrio, la coordinación y la alineación de la columna. Es un movimiento de bajo impacto, ideal para fortalecer la cadena posterior y mejorar el control funcional general.\n\n1. Colócate a cuatro patas con las manos bajo los hombros y las rodillas bajo las caderas, manteniendo la columna neutra.\n2. Extiende el brazo derecho hacia delante y la pierna izquierda hacia atrás a la vez, manteniendo las caderas niveladas.\n3. Haz una breve pausa en la extensión completa mientras activas el core y los glúteos.\n4. Vuelve a la posición inicial y repite por el lado contrario",
+        "created": "2026-06-19T17:56:37.881762+02:00",
+        "language": 4,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      },
+      {
+        "id": 4082,
+        "uuid": "e75156fd-267f-483b-9e1a-9f3a531e9224",
+        "name": "Bird Dog",
+        "exercise": 1572,
+        "description": "<p>Der Bird Dog ist eine Übung für die Rumpfstabilität, die Gleichgewicht, Koordination und die Ausrichtung der Wirbelsäule verbessert. Es ist eine gelenkschonende Bewegung, die sich ideal zum Stärken der hinteren Muskelkette und zur Verbesserung der allgemeinen funktionellen Kontrolle eignet.</p>\n<ol>\n<li>Beginne im Vierfüßlerstand mit den Händen unter den Schultern und den Knien unter den Hüften und halte deine Wirbelsäule neutral.</li>\n<li>Strecke gleichzeitig deinen rechten Arm nach vorn und dein linkes Bein nach hinten und halte die Hüften gerade.</li>\n<li>Halte bei voller Streckung kurz inne, während du Rumpf und Gesäßmuskulatur anspannst.</li>\n<li>Kehre in die Ausgangsposition zurück und wiederhole die Bewegung auf der anderen Seite</li>\n</ol>\n",
+        "description_source": "Der Bird Dog ist eine Übung für die Rumpfstabilität, die Gleichgewicht, Koordination und die Ausrichtung der Wirbelsäule verbessert. Es ist eine gelenkschonende Bewegung, die sich ideal zum Stärken der hinteren Muskelkette und zur Verbesserung der allgemeinen funktionellen Kontrolle eignet.\n\n1. Beginne im Vierfüßlerstand mit den Händen unter den Schultern und den Knien unter den Hüften und halte deine Wirbelsäule neutral.\n2. Strecke gleichzeitig deinen rechten Arm nach vorn und dein linkes Bein nach hinten und halte die Hüften gerade.\n3. Halte bei voller Streckung kurz inne, während du Rumpf und Gesäßmuskulatur anspannst.\n4. Kehre in die Ausgangsposition zurück und wiederhole die Bewegung auf der anderen Seite",
+        "created": "2026-06-19T17:56:37.323048+02:00",
+        "language": 1,
+        "aliases": [
+          {
+            "id": 658,
+            "uuid": "02165047-711b-497a-a3b7-6a7593fb3702",
+            "alias": "Vierfüßlerstand diagonal"
+          }
+        ],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      }
+    ],
+    "variation_group": null,
+    "videos": [],
+    "author_history": [
+      "Settebello"
+    ],
+    "total_authors_history": [
+      "wger.de",
+      "Settebello"
+    ]
+  },
+  {
+    "id": 178,
+    "uuid": "d4db2355-4c99-4d80-a179-6aeced7c7fed",
+    "created": "2023-08-06T10:17:17.422900+02:00",
+    "last_update": "2026-07-23T12:24:55.948093+02:00",
+    "last_update_global": "2026-10-24T15:57:35.876769+02:00",
+    "category": {
+      "id": 10,
+      "name": "Abs"
+    },
+    "muscles": [
+      {
+        "id": 6,
+        "name": "Rectus abdominis",
+        "name_en": "Abs",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-6.592f938fa8c7.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-6.370f77c2860e.svg"
+      }
+    ],
+    "muscles_secondary": [
+      {
+        "id": 14,
+        "name": "Obliquus externus abdominis",
+        "name_en": "",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-14.153978038d0b.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-14.afd582849ae9.svg"
+      }
+    ],
+    "equipment": [],
+    "license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_author": "Metin",
+    "images": [],
+    "translations": [
+      {
+        "id": 2707,
+        "uuid": "b44cab92-34af-40b8-9868-f1d7a16596a0",
+        "name": "Bicho Muerto",
+        "exercise": 178,
+        "description": "<p>Este es un ejercicio fundamental para el control y la estabilidad del core, enfocado en mantener la espalda baja segura mientras se mueven las extremidades.</p>\n<p><strong>Instrucciones:</strong></p>\n<p>Acuéstate boca arriba con las caderas y rodillas flexionadas a 90° (posición de \"mesa\") y los brazos extendidos rectos hacia el techo.</p>\n<p><strong>La regla de oro:</strong> Presiona tu espalda baja contra el suelo para eliminar cualquier espacio. Esta conexión debe mantenerse durante todo el ejercicio.</p>\n<p>De forma lenta y controlada, baja tu brazo derecho y tu pierna izquierda simultáneamente, casi hasta tocar el suelo. Regresa a la posición inicial y alterna con el otro lado. Exhala profundamente a medida que extiendes las extremidades.</p>\n",
+        "description_source": "Este es un ejercicio fundamental para el control y la estabilidad del core, enfocado en mantener la espalda baja segura mientras se mueven las extremidades.\n\n**Instrucciones:**\n\nAcuéstate boca arriba con las caderas y rodillas flexionadas a 90° (posición de \"mesa\") y los brazos extendidos rectos hacia el techo.\n\n**La regla de oro:** Presiona tu espalda baja contra el suelo para eliminar cualquier espacio. Esta conexión debe mantenerse durante todo el ejercicio.\n\nDe forma lenta y controlada, baja tu brazo derecho y tu pierna izquierda simultáneamente, casi hasta tocar el suelo. Regresa a la posición inicial y alterna con el otro lado. Exhala profundamente a medida que extiendes las extremidades.",
+        "created": "2025-09-16T18:26:23.900887+02:00",
+        "language": 4,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wgerjhn",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wgerjhn"
+        ]
+      },
+      {
+        "id": 5286,
+        "uuid": "596d3157-4abd-4ec6-9ca7-44055f92c54c",
+        "name": "Dead Bug",
+        "exercise": 178,
+        "description": "<p>Deite-se de costas com quadris e joelhos flexionados a 90 graus. Eleve os dois braços em direção ao teto. Puxe a lombar contra o chão para eliminar o espaço entre ela e o solo. Comece estendendo uma das pernas e tocando o calcanhar no chão. Ao estender uma perna, expire o máximo que puder, mantendo a lombar colada ao chão. Quando não conseguir mais expirar, traga o joelho de volta à posição inicial. Aumente a dificuldade segurando peso nas mãos ou estendendo o braço e a perna opostos.</p>\n",
+        "description_source": "Deite-se de costas com quadris e joelhos flexionados a 90 graus. Eleve os dois braços em direção ao teto. Puxe a lombar contra o chão para eliminar o espaço entre ela e o solo. Comece estendendo uma das pernas e tocando o calcanhar no chão. Ao estender uma perna, expire o máximo que puder, mantendo a lombar colada ao chão. Quando não conseguir mais expirar, traga o joelho de volta à posição inicial. Aumente a dificuldade segurando peso nas mãos ou estendendo o braço e a perna opostos.",
+        "created": "2026-10-24T15:57:35.876755+02:00",
+        "language": 7,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "jptjptjptjpt",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "jptjptjptjpt"
+        ]
+      },
+      {
+        "id": 544,
+        "uuid": "e3c163b4-205e-457f-8b91-68e5c6d6be96",
+        "name": "Deadbug",
+        "exercise": 178,
+        "description": "<p>Lie on your back, with your hips and knees bent to 90°. Raise both arms toward the ceiling. Pull your lower back to the floor to eliminate the gap. Start by pressing one leg out, and tapping the heel to the floor. \"As you extend one leg, exhale as much as you can, keeping your lower back glued to the floor,\" Dunham says. When you can’t exhale any more, pull your knee back to the starting position. Make this more difficult by holding weight in your hands, or by lowering opposite arm and leg.</p>\n",
+        "description_source": "Lie on your back, with your hips and knees bent to 90°. Raise both arms toward the ceiling. Pull your lower back to the floor to eliminate the gap. Start by pressing one leg out, and tapping the heel to the floor. \"As you extend one leg, exhale as much as you can, keeping your lower back glued to the floor,\" Dunham says. When you can’t exhale any more, pull your knee back to the starting position. Make this more difficult by holding weight in your hands, or by lowering opposite arm and leg.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 2,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "Metin",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Metin"
+        ]
+      },
+      {
+        "id": 3594,
+        "uuid": "c72aee79-b918-4eb2-a9e4-58fe9c3ee073",
+        "name": "Deadbug",
+        "exercise": 178,
+        "description": "<p>Lege dich auf den Rücken, Hüfte und Knie um 90° gebeugt. Hebe beide Arme zur Decke. Drücke deinen unteren Rücken in den Boden, um den Spalt zu schließen. Beginne, indem du ein Bein nach vorne ausstreckst und die Ferse auf dem Boden auftippst. „Während du ein Bein streckst, atme so weit wie möglich aus und halte deinen unteren Rücken fest am Boden“, sagt Dunham. Wenn du nicht weiter ausatmen kannst, ziehe das Knie zurück in die Ausgangsposition. Erschwere die Übung, indem du Gewicht in den Händen hältst oder den gegenüberliegenden Arm und das gegenüberliegende Bein absenkst.</p>\n",
+        "description_source": "Lege dich auf den Rücken, Hüfte und Knie um 90° gebeugt. Hebe beide Arme zur Decke. Drücke deinen unteren Rücken in den Boden, um den Spalt zu schließen. Beginne, indem du ein Bein nach vorne ausstreckst und die Ferse auf dem Boden auftippst. „Während du ein Bein streckst, atme so weit wie möglich aus und halte deinen unteren Rücken fest am Boden“, sagt Dunham. Wenn du nicht weiter ausatmen kannst, ziehe das Knie zurück in die Ausgangsposition. Erschwere die Übung, indem du Gewicht in den Händen hältst oder den gegenüberliegenden Arm und das gegenüberliegende Bein absenkst.",
+        "created": "2026-06-19T17:52:10.616259+02:00",
+        "language": 1,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      },
+      {
+        "id": 4431,
+        "uuid": "34241bf0-8110-49a1-bc3d-0cbcf3c9e6d3",
+        "name": "Deadbug",
+        "exercise": 178,
+        "description": "<p>Allongez-vous sur le dos, les hanches et les genoux fléchis à 90°. Levez les deux bras vers le plafond. Plaquez le bas de votre dos contre le sol pour supprimer tout espace. Commencez en tendant une jambe et en touchant le sol avec le talon. À mesure que vous tendez une jambe, expirez autant que possible en gardant le bas du dos collé au sol. Lorsque vous ne pouvez plus expirer, ramenez votre genou vers la position de départ. Rendez l'exercice plus difficile en tenant un poids dans les mains, ou en abaissant simultanément le bras et la jambe opposés.</p>\n",
+        "description_source": "Allongez-vous sur le dos, les hanches et les genoux fléchis à 90°. Levez les deux bras vers le plafond. Plaquez le bas de votre dos contre le sol pour supprimer tout espace. Commencez en tendant une jambe et en touchant le sol avec le talon. À mesure que vous tendez une jambe, expirez autant que possible en gardant le bas du dos collé au sol. Lorsque vous ne pouvez plus expirer, ramenez votre genou vers la position de départ. Rendez l'exercice plus difficile en tenant un poids dans les mains, ou en abaissant simultanément le bras et la jambe opposés.",
+        "created": "2026-06-19T18:42:58.757223+02:00",
+        "language": 12,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      },
+      {
+        "id": 5124,
+        "uuid": "f4cde681-2ab5-48fc-87f4-8a29591cac53",
+        "name": "Мертвий жук",
+        "exercise": 178,
+        "description": "<p>«Мертвий жук» — це функціональна вправа для м'язів живота, яка тренує стабільність кору (прямого та поперечного м'язів преса) без створення шкідливого навантаження на поперек. Вона полягає в почерговому русі протилежних рук і ніг при збереженні повної нерухомості хребта.\nТехніка виконання:</p>\n<ol>\n<li>Початкове положення: Ляжте на спину, зігніть ноги в тазостегнових і колінних суглобах під кутом 90 градусів (гомілки паралельні підлозі). Підніміть обидві руки прямо вгору до стелі. Головне: Повністю притисніть поперек до підлоги, щоб прибрати будь-який просвіт під спиною.</li>\n<li>Рух (ексцентрична фаза): На глибокому видиху плавно опустіть одну руку назад за голову, одночасно випрямляючи та опускаючи протилежну ногу вперед, поки п'ята майже не торкнеться підлоги. Видихайте якомога сильніше, утримуючи поперек «приклеєним» до підлоги.</li>\n<li>Повернення (концентрична фаза): Коли повітря для видиху закінчиться, на вдиху підконтрольно поверніть руку та ногу у вихідне положення. Повторіть рух для іншої пари руки та ноги.</li>\n</ol>\n",
+        "description_source": "«Мертвий жук» — це функціональна вправа для м'язів живота, яка тренує стабільність кору (прямого та поперечного м'язів преса) без створення шкідливого навантаження на поперек. Вона полягає в почерговому русі протилежних рук і ніг при збереженні повної нерухомості хребта.\nТехніка виконання:\n1. Початкове положення: Ляжте на спину, зігніть ноги в тазостегнових і колінних суглобах під кутом 90 градусів (гомілки паралельні підлозі). Підніміть обидві руки прямо вгору до стелі. Головне: Повністю притисніть поперек до підлоги, щоб прибрати будь-який просвіт під спиною.\n2. Рух (ексцентрична фаза): На глибокому видиху плавно опустіть одну руку назад за голову, одночасно випрямляючи та опускаючи протилежну ногу вперед, поки п'ята майже не торкнеться підлоги. Видихайте якомога сильніше, утримуючи поперек «приклеєним» до підлоги.\n3. Повернення (концентрична фаза): Коли повітря для видиху закінчиться, на вдиху підконтрольно поверніть руку та ногу у вихідне положення. Повторіть рух для іншої пари руки та ноги.",
+        "created": "2026-10-10T16:48:37.343147+02:00",
+        "language": 15,
+        "aliases": [
+          {
+            "id": 757,
+            "uuid": "6c6400d6-f8f5-49b6-9e1b-64157d939012",
+            "alias": "стабілізація кору «жук»"
+          },
+          {
+            "id": 758,
+            "uuid": "dca68f50-24f0-4cfe-b71b-97a9031b5f1b",
+            "alias": "протилежне опускання рук і ніг лежачи"
+          }
+        ],
+        "notes": [
+          {
+            "id": 786,
+            "uuid": "78e7c95d-e50c-4488-b345-5e16447c9f33",
+            "translation": 5124,
+            "comment": "Приклейте поперек до підлоги — якщо під вашою спиною може пройти долоня, вправа втрачає сенс і перевантажує поперек. Зменшіть амплітуду опускання ніг, якщо спина відривається."
+          },
+          {
+            "id": 787,
+            "uuid": "56585935-a1f6-46e9-af59-cf8b2669a3aa",
+            "translation": 5124,
+            "comment": "Повний видих — робіть рух максимально повільно і вичавлюйте все повітря з легень у нижній точці, щоб сильніше увімкнути глибокий прес."
+          },
+          {
+            "id": 788,
+            "uuid": "662f0f73-83bc-4dd1-bb18-db07381c5cf2",
+            "translation": 5124,
+            "comment": "Контролюйте кути — нога, яка залишається вгорі, повинна чітко тримати кут 90 градусів і не підтягуватися ближче до грудей."
+          }
+        ],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "aom44ja6w@mozmail.com",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "aom44ja6w@mozmail.com"
+        ]
+      }
+    ],
+    "variation_group": null,
+    "videos": [],
+    "author_history": [
+      "Metin"
+    ],
+    "total_authors_history": [
+      "Metin",
+      "wger.de",
+      "jptjptjptjpt",
+      "wgerjhn",
+      "aom44ja6w@mozmail.com"
+    ]
+  },
+  {
+    "id": 1243,
+    "uuid": "58ca3e51-ea64-4771-a74a-a74d29f5c40c",
+    "created": "2024-02-28T19:46:47.790779+01:00",
+    "last_update": "2026-10-31T00:05:43.010741+01:00",
+    "last_update_global": "2026-10-31T00:05:43.010741+01:00",
+    "category": {
+      "id": 9,
+      "name": "Legs"
+    },
+    "muscles": [
+      {
+        "id": 7,
+        "name": "Gastrocnemius",
+        "name_en": "Calves",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-7.edbd8c381b0c.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-7.2f836b0cd383.svg"
+      },
+      {
+        "id": 15,
+        "name": "Soleus",
+        "name_en": "",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-15.ae8e305fc9e4.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-15.9bdd8751b3e7.svg"
+      }
+    ],
+    "muscles_secondary": [],
+    "equipment": [
+      {
+        "id": 7,
+        "name": "none (bodyweight exercise)"
+      }
+    ],
+    "license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_author": "erikocobra",
+    "images": [
+      {
+        "id": 453,
+        "uuid": "53d4fabe-c994-4907-873f-8d82813a9832",
+        "exercise": 1243,
+        "exercise_uuid": "58ca3e51-ea64-4771-a74a-a74d29f5c40c",
+        "image": "https://wger.de/media/exercise-images/1243/53d4fabe-c994-4907-873f-8d82813a9832.png",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/1243/53d4fabe-c994-4907-873f-8d82813a9832.png.200x200_q85.jpg",
+          "medium": "https://wger.de/media/exercise-images/1243/53d4fabe-c994-4907-873f-8d82813a9832.png.400x400_q85.jpg"
+        },
+        "is_main": true,
+        "style": "4",
+        "license": 2,
+        "license_title": "Double Leg Calf Raise",
+        "license_object_url": "https://commons.wikimedia.org/wiki/File:Exercise_Heel_Raise_Two_Legs.png",
+        "license_author": "erikocobra",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "erikocobra"
+        ],
+        "is_ai_generated": false
+      }
+    ],
+    "translations": [
+      {
+        "id": 3796,
+        "uuid": "85288ee7-5e22-4e89-8a3a-83f7d4310438",
+        "name": "Beidbeiniges Wadenheben",
+        "exercise": 1243,
+        "description": "<p>Das beidbeinige Wadenheben ist wichtig, um Kontrolle und Stabilität rund um Sprunggelenk und Knie zu stärken und aufzubauen sowie Gleichgewicht und Kontrolle für Hüfte und Becken zu schaffen.</p>\n",
+        "description_source": "Das beidbeinige Wadenheben ist wichtig, um Kontrolle und Stabilität rund um Sprunggelenk und Knie zu stärken und aufzubauen sowie Gleichgewicht und Kontrolle für Hüfte und Becken zu schaffen.",
+        "created": "2026-06-19T17:54:01.108424+02:00",
+        "language": 1,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      },
+      {
+        "id": 2205,
+        "uuid": "1f7dcea9-f227-407c-ab11-3533c5526eab",
+        "name": "Double Leg Calf Raise",
+        "exercise": 1243,
+        "description": "<p>The double leg heel raise is important to strengthen and create control and stability around the ankle and knee, and provide balance and control for the hip and pelvis.</p>\n",
+        "description_source": "The double leg heel raise is important to strengthen and create control and stability around the ankle and knee, and provide balance and control for the hip and pelvis.",
+        "created": "2024-02-28T19:46:48.033282+01:00",
+        "language": 2,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "erikocobra",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "erikocobra"
+        ]
+      },
+      {
+        "id": 3797,
+        "uuid": "7f308baf-1c91-42d0-95ee-92fe5c463491",
+        "name": "Elevación de talones a dos piernas",
+        "exercise": 1243,
+        "description": "<p>La elevación de talones a dos piernas es importante para fortalecer y crear control y estabilidad alrededor del tobillo y la rodilla, y para aportar equilibrio y control a la cadera y la pelvis.</p>\n",
+        "description_source": "La elevación de talones a dos piernas es importante para fortalecer y crear control y estabilidad alrededor del tobillo y la rodilla, y para aportar equilibrio y control a la cadera y la pelvis.",
+        "created": "2026-06-19T17:54:01.816438+02:00",
+        "language": 4,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      },
+      {
+        "id": 5403,
+        "uuid": "e02ae67c-9c6f-468b-9323-d60d3e03bd0d",
+        "name": "Elevação de panturrilha bilateral",
+        "exercise": 1243,
+        "description": "<p>A elevação de panturrilha com as duas pernas é importante para fortalecer e criar controle e estabilidade em torno do tornozelo e do joelho, além de dar equilíbrio e controle ao quadril e à pelve.</p>\n",
+        "description_source": "A elevação de panturrilha com as duas pernas é importante para fortalecer e criar controle e estabilidade em torno do tornozelo e do joelho, além de dar equilíbrio e controle ao quadril e à pelve.",
+        "created": "2026-10-24T15:58:26.768029+02:00",
+        "language": 7,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "jptjptjptjpt",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "jptjptjptjpt"
+        ]
+      },
+      {
+        "id": 4541,
+        "uuid": "605738f8-7be2-4f9f-89d3-e0c7f026235c",
+        "name": "Extension des mollets sur deux jambes",
+        "exercise": 1243,
+        "description": "<p>L'extension des talons sur deux jambes est importante pour renforcer et développer le contrôle et la stabilité autour de la cheville et du genou, et pour assurer l'équilibre et le contrôle de la hanche et du bassin.</p>\n",
+        "description_source": "L'extension des talons sur deux jambes est importante pour renforcer et développer le contrôle et la stabilité autour de la cheville et du genou, et pour assurer l'équilibre et le contrôle de la hanche et du bassin.",
+        "created": "2026-06-19T18:43:55.028631+02:00",
+        "language": 12,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      }
+    ],
+    "variation_group": "4b54f372-2aef-4741-b76d-85e3f376f1d7",
+    "videos": [],
+    "author_history": [
+      "erikocobra"
+    ],
+    "total_authors_history": [
+      "wger.de",
+      "jptjptjptjpt",
+      "erikocobra"
+    ]
+  },
+  {
+    "id": 1104,
+    "uuid": "2e00d8e5-19a2-42ad-a954-f06a56f56561",
+    "created": "2023-08-06T10:17:17.422900+02:00",
+    "last_update": "2026-09-24T22:47:27.457760+02:00",
+    "last_update_global": "2026-09-24T22:47:27.457760+02:00",
+    "category": {
+      "id": 15,
+      "name": "Cardio"
+    },
+    "muscles": [
+      {
+        "id": 11,
+        "name": "Biceps femoris",
+        "name_en": "Hamstrings",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-11.54ef31755917.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-11.a2bc76fe157a.svg"
+      },
+      {
+        "id": 7,
+        "name": "Gastrocnemius",
+        "name_en": "Calves",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-7.edbd8c381b0c.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-7.2f836b0cd383.svg"
+      },
+      {
+        "id": 8,
+        "name": "Gluteus maximus",
+        "name_en": "Glutes",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-8.fbdfb46f3bc0.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-8.605e4e1a0277.svg"
+      },
+      {
+        "id": 12,
+        "name": "Latissimus dorsi",
+        "name_en": "Lats",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-12.6a5de7a0e373.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-12.974a8c6def63.svg"
+      },
+      {
+        "id": 14,
+        "name": "Obliquus externus abdominis",
+        "name_en": "",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-14.153978038d0b.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-14.afd582849ae9.svg"
+      },
+      {
+        "id": 10,
+        "name": "Quadriceps femoris",
+        "name_en": "Quads",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-10.b1445ea1acf6.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-10.55e36d852778.svg"
+      },
+      {
+        "id": 6,
+        "name": "Rectus abdominis",
+        "name_en": "Abs",
+        "is_front": true,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-6.592f938fa8c7.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-6.370f77c2860e.svg"
+      }
+    ],
+    "muscles_secondary": [],
+    "equipment": [
+      {
+        "id": 7,
+        "name": "none (bodyweight exercise)"
+      }
+    ],
+    "license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_author": "",
+    "images": [],
+    "translations": [
+      {
+        "id": 2067,
+        "uuid": "8cc7b46b-0a20-401a-8042-b68b85ac821d",
+        "name": "Walking",
+        "exercise": 1104,
+        "description": "<p>Walking outdoor or indoor, try keeping a pace of at list 100 steps per minute.</p>\n",
+        "description_source": "Walking outdoor or indoor, try keeping a pace of at list 100 steps per minute.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 2,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": []
+      }
+    ],
+    "variation_group": "d47fc5dd-7d8f-4e95-a0d0-101dfd38ad99",
+    "videos": [],
+    "author_history": [],
+    "total_authors_history": []
+  },
+  {
+    "id": 319,
+    "uuid": "eeeb42ae-6a41-4127-b2ec-72376119531b",
+    "created": "2023-08-06T10:17:17.422900+02:00",
+    "last_update": "2026-10-31T00:07:20.090182+01:00",
+    "last_update_global": "2026-10-31T00:07:20.090182+01:00",
+    "category": {
+      "id": 15,
+      "name": "Cardio"
+    },
+    "muscles": [],
+    "muscles_secondary": [],
+    "equipment": [],
+    "license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_author": "Papazit",
+    "images": [],
+    "translations": [
+      {
+        "id": 5321,
+        "uuid": "4a936132-b631-492c-a393-7ed89381ccf4",
+        "name": "Corrida leve",
+        "exercise": 319,
+        "description": "<p>Calce o tênis, saia para a rua e comece a correr em ritmo moderado.</p>\n",
+        "description_source": "Calce o tênis, saia para a rua e comece a correr em ritmo moderado.",
+        "created": "2026-10-24T15:57:51.346719+02:00",
+        "language": 7,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "jptjptjptjpt",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "jptjptjptjpt"
+        ]
+      },
+      {
+        "id": 1068,
+        "uuid": "d8756792-07dc-4353-84b2-8f2470fb55de",
+        "name": "Joggen",
+        "exercise": 319,
+        "description": "",
+        "description_source": "",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 1,
+        "aliases": [
+          {
+            "id": 545,
+            "uuid": "364519f7-9884-4a3c-b996-db563a4a3b0a",
+            "alias": "Rennen"
+          },
+          {
+            "id": 546,
+            "uuid": "e8ef0cf2-3b9c-45e9-8590-eb11b061c6e3",
+            "alias": "Laufen"
+          }
+        ],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "Papazit",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de",
+          "Papazit"
+        ]
+      },
+      {
+        "id": 423,
+        "uuid": "7277d3bb-e68b-48fb-829e-37e13268f124",
+        "name": "Jogging",
+        "exercise": 319,
+        "description": "<p>Get your shoes on, go outside and start running at a moderate pace.</p>\n",
+        "description_source": "Get your shoes on, go outside and start running at a moderate pace.",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 2,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "Papazit",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Papazit"
+        ]
+      },
+      {
+        "id": 261,
+        "uuid": "c59e493d-4331-4a86-b16f-9b399996ecd5",
+        "name": "Бег",
+        "exercise": 319,
+        "description": "<p>Бег предоставляет хорошие условия в качестве аэробной тренировки, которая увеличивает порог выносливости, положительно влияет на сердечно-сосудистую систему, повышает обмен веществ в организме и, таким образом, помогает осуществлять контроль за весом тела. Бег позитивно влияет на иммунную систему и улучшает тонус кожи. Укрепление мускулатуры ног и улучшение обмена веществ помогает предотвратить и устранить целлюлит.</p>\n<p>https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B3</p>\n",
+        "description_source": "Бег предоставляет хорошие условия в качестве аэробной тренировки, которая увеличивает порог выносливости, положительно влияет на сердечно-сосудистую систему, повышает обмен веществ в организме и, таким образом, помогает осуществлять контроль за весом тела. Бег позитивно влияет на иммунную систему и улучшает тонус кожи. Укрепление мускулатуры ног и улучшение обмена веществ помогает предотвратить и устранить целлюлит.\n\nhttps://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B3",
+        "created": "2023-08-06T10:17:17.349574+02:00",
+        "language": 5,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "Papazit",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "Papazit",
+          "dewian000"
+        ]
+      }
+    ],
+    "variation_group": "410fbd5a-e57c-4c39-b3b5-d49470ec141a",
+    "videos": [],
+    "author_history": [
+      "Papazit"
+    ],
+    "total_authors_history": [
+      "wger.de",
+      "jptjptjptjpt",
+      "dewian000",
+      "Papazit"
+    ]
+  },
+  {
+    "id": 1239,
+    "uuid": "f36dfa40-7586-4721-a434-1fd878232c62",
+    "created": "2024-02-28T18:45:30.275387+01:00",
+    "last_update": "2026-09-21T00:54:14.022108+02:00",
+    "last_update_global": "2026-09-21T00:54:14.022108+02:00",
+    "category": {
+      "id": 9,
+      "name": "Legs"
+    },
+    "muscles": [
+      {
+        "id": 7,
+        "name": "Gastrocnemius",
+        "name_en": "Calves",
+        "is_front": false,
+        "image_url_main": "https://wger.de/static/images/muscles/main/muscle-7.edbd8c381b0c.svg",
+        "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-7.2f836b0cd383.svg"
+      }
+    ],
+    "muscles_secondary": [],
+    "equipment": [
+      {
+        "id": 7,
+        "name": "none (bodyweight exercise)"
+      }
+    ],
+    "license": {
+      "id": 2,
+      "full_name": "Creative Commons Attribution Share Alike 4",
+      "short_name": "CC-BY-SA 4",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_author": "erikocobra",
+    "images": [
+      {
+        "id": 452,
+        "uuid": "5026373a-a7b4-4e26-a0aa-c46634205196",
+        "exercise": 1239,
+        "exercise_uuid": "f36dfa40-7586-4721-a434-1fd878232c62",
+        "image": "https://wger.de/media/exercise-images/1239/5026373a-a7b4-4e26-a0aa-c46634205196.jpg",
+        "thumbnails": {
+          "small": "https://wger.de/media/exercise-images/1239/5026373a-a7b4-4e26-a0aa-c46634205196.jpg.200x200_q85.jpg",
+          "medium": "https://wger.de/media/exercise-images/1239/5026373a-a7b4-4e26-a0aa-c46634205196.jpg.400x400_q85.jpg"
+        },
+        "is_main": true,
+        "style": "4",
+        "license": 2,
+        "license_title": "Standing Calf Stretch",
+        "license_object_url": "https://www.flickr.com/photos/mdandersonfocused/",
+        "license_author": "erikocobra",
+        "license_author_url": "https://www.flickr.com/photos/mdandersonfocused/",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "erikocobra"
+        ],
+        "is_ai_generated": false
+      }
+    ],
+    "translations": [
+      {
+        "id": 3790,
+        "uuid": "73f9b1ef-82e8-452c-bb58-15818f48ca41",
+        "name": "Estiramiento de gemelos de pie",
+        "exercise": 1239,
+        "description": "<p>Este estiramiento trabaja el gastrocnemio (el músculo principal de la pantorrilla, que flexiona la rodilla y el pie). Es fácil de realizar en cualquier lugar. Todo lo que necesitas es una pared o una silla.</p>\n",
+        "description_source": "Este estiramiento trabaja el gastrocnemio (el músculo principal de la pantorrilla, que flexiona la rodilla y el pie). Es fácil de realizar en cualquier lugar. Todo lo que necesitas es una pared o una silla.",
+        "created": "2026-06-19T17:53:58.000686+02:00",
+        "language": 4,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      },
+      {
+        "id": 2201,
+        "uuid": "4799af4f-e9f7-4c3f-a18d-ca391d2ac01e",
+        "name": "Standing Calf Stretch",
+        "exercise": 1239,
+        "description": "<p>This stretch targets the gastrocnemius (the chief muscle of the calf of the leg, which flexes the knee and foot). It is easy to perform anywhere. All you need is a wall or a chair.</p>\n",
+        "description_source": "This stretch targets the gastrocnemius (the chief muscle of the calf of the leg, which flexes the knee and foot). It is easy to perform anywhere. All you need is a wall or a chair.",
+        "created": "2024-02-28T18:45:30.548662+01:00",
+        "language": 2,
+        "aliases": [
+          {
+            "id": 1023,
+            "uuid": "52b910cb-1f5c-42c0-9ad0-31f531e2e3a4",
+            "alias": "Wall Calf Stretch"
+          }
+        ],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "erikocobra",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "erikocobra"
+        ]
+      },
+      {
+        "id": 3789,
+        "uuid": "5af56086-1c41-49a7-a533-77329a65dd8a",
+        "name": "Stehende Wadendehnung",
+        "exercise": 1239,
+        "description": "<p>Diese Dehnung zielt auf den Gastrocnemius ab (den wichtigsten Muskel der Wade, der Knie und Fuß beugt). Sie lässt sich überall leicht ausführen. Alles, was du brauchst, ist eine Wand oder ein Stuhl.</p>\n",
+        "description_source": "Diese Dehnung zielt auf den Gastrocnemius ab (den wichtigsten Muskel der Wade, der Knie und Fuß beugt). Sie lässt sich überall leicht ausführen. Alles, was du brauchst, ist eine Wand oder ein Stuhl.",
+        "created": "2026-06-19T17:53:57.460374+02:00",
+        "language": 1,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      },
+      {
+        "id": 4537,
+        "uuid": "f74c24ab-fc2a-43b6-82d5-52e079429b1e",
+        "name": "Étirement des mollets debout",
+        "exercise": 1239,
+        "description": "<p>Cet étirement cible le gastrocnémien (le principal muscle du mollet de la jambe, qui fléchit le genou et le pied). Il est facile à réaliser n'importe où. Il vous suffit d'un mur ou d'une chaise.</p>\n",
+        "description_source": "Cet étirement cible le gastrocnémien (le principal muscle du mollet de la jambe, qui fléchit le genou et le pied). Il est facile à réaliser n'importe où. Il vous suffit d'un mur ou d'une chaise.",
+        "created": "2026-06-19T18:43:53.026150+02:00",
+        "language": 12,
+        "aliases": [],
+        "notes": [],
+        "license": 2,
+        "license_title": "",
+        "license_object_url": "",
+        "license_author": "wger.de",
+        "license_author_url": "",
+        "license_derivative_source_url": "",
+        "author_history": [
+          "wger.de"
+        ]
+      }
+    ],
+    "variation_group": "0def44de-f872-4fd3-9c69-56d41df33d19",
+    "videos": [],
+    "author_history": [
+      "erikocobra"
+    ],
+    "total_authors_history": [
+      "wger.de",
+      "erikocobra"
+    ]
+  }
+]
